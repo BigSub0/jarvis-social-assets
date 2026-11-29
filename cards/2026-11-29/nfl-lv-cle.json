@@ -1,0 +1,16 @@
+{
+  "date": "2026-11-29", "sport": "football", "seed": 3872,
+  "live": "SUNDAY NIGHT FOOTBALL · WEEK 12", "hook": ["SNF IN", "THE LAND"],
+  "time": "8:20 PM ET", "network": "NBC", "venue": "HUNTINGTON BANK FIELD", "venuePhoto": "", "photoCredit": "",
+  "away": {"name": "Raiders", "city": "Las Vegas", "abbr": "LV", "rec": "4-7", "color": "#000000", "color2": "#A5ACAF"},
+  "home": {"name": "Browns", "city": "Cleveland", "abbr": "CLE", "rec": "6-4", "color": "#311D00", "color2": "#FF3C00"},
+  "p1": {"team": "away", "pos": "QUARTERBACK", "first": "FERNANDO", "last": "MENDOZA", "stat": "458 YDS", "sub": ["3 TD, 1 INT this season", "Rookie, No. 1 overall pick"]},
+  "p2": {"team": "home", "pos": "QUARTERBACK", "first": "DESHAUN", "last": "WATSON", "stat": "2,118 YDS", "sub": ["7 TD, 4 INT this season", "266 rush yds, 2 rush TD"]},
+  "nugget": {"hit": 11, "total": 11, "player": "ASHTON JEANTY", "head": "JEANTY: 3+ CATCHES", "text": "3+ receptions in all 11 games this season (avg 4.6)."},
+  "notes": [
+    {"e": "🔥", "t": "HOT STREAK · LV", "h": "JEANTY 169", "d": "Scrimmage yds at Denver"},
+    {"e": "💣", "t": "POWER · LV", "h": "MENDOZA 3 TD", "d": "267 yds in 2nd career start"},
+    {"e": "🏆", "t": "HISTORY · CLE", "h": "4-0 AT HOME", "d": "First such start since 1963"},
+    {"e": "🚑", "t": "INJURY · LV", "h": "BOWERS Q", "d": "Ankle; questionable Sunday"}
+  ]
+}

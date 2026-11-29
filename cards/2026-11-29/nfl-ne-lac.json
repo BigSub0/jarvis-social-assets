@@ -1,0 +1,16 @@
+{
+  "date": "2026-11-29", "sport": "football", "seed": 6417,
+  "live": "NFL SUNDAY · WEEK 12", "hook": ["BACKUP QBS", "COLLIDE"],
+  "time": "4:05 PM ET", "network": "CBS", "venue": "SOFI STADIUM", "venuePhoto": "", "photoCredit": "",
+  "away": {"name": "Patriots", "city": "New England", "abbr": "NE", "rec": "5-5", "color": "#002244", "color2": "#C60C30"},
+  "home": {"name": "Chargers", "city": "Los Angeles", "abbr": "LAC", "rec": "1-9", "color": "#0080C6", "color2": "#FFC20E"},
+  "p1": {"team": "away", "pos": "OUTSIDE LINEBACKER", "first": "ELIJAH", "last": "PONDER", "stat": "7.5 SACKS", "sub": ["Leads the Patriots", "Half a sack+ in 7 of 10"]},
+  "p2": {"team": "home", "pos": "RUNNING BACK", "first": "OMARION", "last": "HAMPTON", "stat": "563 YDS", "sub": ["194 rush yds, last 2 games", "Expected lead back"]},
+  "nugget": {"hit": 7, "total": 10, "player": "OMARION HAMPTON", "head": "HAMPTON: 40+ RUSH YDS", "text": "40+ rushing yards in 7 of 10 games this season (avg 56.3)."},
+  "notes": [
+    {"e": "🔥", "t": "HOT STREAK · LAC", "h": "HAMPTON 194", "d": "Rush yds over last 2 games"},
+    {"e": "💪", "t": "POWER · NE", "h": "PONDER 7.5", "d": "Team-high sacks this season"},
+    {"e": "🏈", "t": "BIG GAME · NE", "h": "DOUGLAS 102", "d": "Season-high rec yds vs GB"},
+    {"e": "🚑", "t": "INJURY · BOTH", "h": "QBS OUT", "d": "Maye, Herbert out; backups go"}
+  ]
+}
