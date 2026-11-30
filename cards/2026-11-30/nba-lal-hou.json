@@ -1,0 +1,16 @@
+{
+  "date": "2026-11-30", "sport": "basketball", "seed": 3071,
+  "live": "NBA · MONDAY NIGHT", "hook": ["LUKA'S", "36 A NIGHT"],
+  "time": "7:30 PM ET", "network": "PEACOCK", "venue": "TOYOTA CENTER", "venuePhoto": "", "photoCredit": "",
+  "away": {"name": "Lakers", "city": "Los Angeles", "abbr": "LAL", "rec": "16-4", "color": "#552583", "color2": "#FDB927"},
+  "home": {"name": "Rockets", "city": "Houston", "abbr": "HOU", "rec": "15-5", "color": "#CE1141", "color2": "#C4CED4"},
+  "p1": {"team": "away", "pos": "GUARD", "first": "LUKA", "last": "DONCIC", "stat": "36.3 PPG", "sub": ["7.7 APG this season", "25+ pts in 16 of 17"]},
+  "p2": {"team": "home", "pos": "CENTER", "first": "ALPEREN", "last": "SENGUN", "stat": "21.9 PPG", "sub": ["9.2 RPG · 7.1 APG", "Rockets won 3 straight"]},
+  "nugget": {"hit": 16, "total": 17, "player": "LUKA DONCIC", "head": "LUKA: 25+ POINTS", "text": "25+ points in 16 of 17 games on his log through 11/27. High: 53 vs POR."},
+  "notes": [
+    {"e": "🔥", "t": "HOT HAND · LAL", "h": "LUKA 53", "d": "Season high vs Portland 11/6"},
+    {"e": "🎯", "t": "SNIPER · LAL", "h": "78 THREES", "d": "Luka in 17 games this season"},
+    {"e": "💪", "t": "WEST CLASH", "h": "16-4 VS 15-5", "d": "Two top-3 teams in the West"},
+    {"e": "🚑", "t": "INJURY · HOU", "h": "ADAMS (KNEE)", "d": "Iffy; Lakers report is clear"}
+  ]
+}

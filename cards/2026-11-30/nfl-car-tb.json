@@ -1,0 +1,16 @@
+{
+  "date": "2026-11-30", "sport": "football", "seed": 8130,
+  "live": "MONDAY NIGHT FOOTBALL · WEEK 12", "hook": ["BUCKY", "NEVER STOPS"],
+  "time": "8:15 PM ET", "network": "ESPN", "venue": "RAYMOND JAMES STADIUM", "venuePhoto": "", "photoCredit": "",
+  "away": {"name": "Panthers", "city": "Carolina", "abbr": "CAR", "rec": "5-5", "color": "#0085CA", "color2": "#101820"},
+  "home": {"name": "Buccaneers", "city": "Tampa Bay", "abbr": "TB", "rec": "3-7", "color": "#D50A0A", "color2": "#34302B"},
+  "p1": {"team": "away", "pos": "QUARTERBACK", "first": "BRYCE", "last": "YOUNG", "stat": "265.1 YPG", "sub": ["18 pass TD in 10 games", "200+ yds in 9 of 10"]},
+  "p2": {"team": "home", "pos": "RUNNING BACK", "first": "BUCKY", "last": "IRVING", "stat": "89.3 RUSH YPG", "sub": ["8 rush TD this season", "106 yds, 2 TD vs CAR (Wk 7)"]},
+  "nugget": {"hit": 10, "total": 10, "player": "BUCKY IRVING", "head": "IRVING: 45+ RUSH YDS", "text": "45+ rushing yards in all 10 games this season (avg 89.3). High: 170 vs ATL."},
+  "notes": [
+    {"e": "🔥", "t": "HOT HAND · TB", "h": "IRVING 170", "d": "Season-high rush yds, Week 8"},
+    {"e": "🎯", "t": "ARM · CAR", "h": "YOUNG 18 TD", "d": "265 pass yds per game"},
+    {"e": "📜", "t": "HISTORY · TB", "h": "43-13 IN WK 7", "d": "Bucs ran for 258 at Carolina"},
+    {"e": "🚑", "t": "INJURY · TB", "h": "WINFIELD OUT", "d": "Ankle; Mayfield expected in"}
+  ]
+}
