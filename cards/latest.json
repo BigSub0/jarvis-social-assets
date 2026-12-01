@@ -1,8 +1,8 @@
 {
-  "date": "2026-11-30",
-  "updated": "2026-11-30T04:42:53-05:00",
+  "date": "2026-12-01",
+  "updated": "2026-12-01T04:48:59-05:00",
   "cards": [
-    {"slot": "pm", "post_time_et": "2026-11-30T19:00:00-05:00", "league": "NBA", "game": "Lakers at Rockets", "away": "LAL", "home": "HOU", "start_et": "2026-11-30T19:30:00-05:00", "look": "retro", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-11-30/nba-lal-hou.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-11-30/nba-lal-hou.mp4", "nugget": "Luka Doncic: 25+ points in 16 of 17 games"},
-    {"slot": "am", "post_time_et": "2026-11-30T07:00:00-05:00", "league": "NFL", "game": "Panthers at Buccaneers", "away": "CAR", "home": "TB", "start_et": "2026-11-30T20:15:00-05:00", "look": "bold", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-11-30/nfl-car-tb.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-11-30/nfl-car-tb.mp4", "nugget": "Bucky Irving: 45+ rushing yards in 10 of 10 games"}
+    {"slot": "pm", "post_time_et": "2026-12-01T19:00:00-05:00", "league": "NBA", "game": "Knicks at Bulls", "away": "NYK", "home": "CHI", "start_et": "2026-12-01T20:00:00-05:00", "look": "hud", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-01/nba-nyk-chi.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-01/nba-nyk-chi.mp4", "nugget": "Jalen Brunson: 19+ points in 17 of 17 games"},
+    {"slot": "am", "post_time_et": "2026-12-01T07:00:00-05:00", "league": "NFL", "game": "Chiefs at Rams", "away": "KC", "home": "LA", "start_et": "2026-12-03T20:15:00-05:00", "look": "stadium", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-01/nfl-kc-la.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-01/nfl-kc-la.mp4", "nugget": "Travis Kelce: 2+ receptions in 11 of 11 games"}
   ]
 }
