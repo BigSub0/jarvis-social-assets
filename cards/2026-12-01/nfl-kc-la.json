@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-01", "sport": "football", "seed": 1203,
+  "live": "THURSDAY NIGHT FOOTBALL · WEEK 13", "hook": ["KELCE", "11 FOR 11"],
+  "time": "THU 8:15 PM ET", "network": "PRIME VIDEO", "venue": "SOFI STADIUM", "venuePhoto": "", "photoCredit": "",
+  "away": {"name": "Chiefs", "city": "Kansas City", "abbr": "KC", "rec": "8-3", "color": "#E31837", "color2": "#FFB81C"},
+  "home": {"name": "Rams", "city": "Los Angeles", "abbr": "LA", "rec": "7-4", "color": "#003594", "color2": "#FFA300"},
+  "p1": {"team": "away", "pos": "QUARTERBACK", "first": "PATRICK", "last": "MAHOMES", "stat": "2,883 YDS", "sub": ["22 TD · 4 INT this season", "Chiefs 8-3 entering TNF"]},
+  "p2": {"team": "home", "pos": "RUNNING BACK", "first": "KYREN", "last": "WILLIAMS", "stat": "7 RUSH TD", "sub": ["10+ carries in 11 of 11", "13.7 carries per game"]},
+  "nugget": {"hit": 11, "total": 11, "player": "TRAVIS KELCE", "head": "KELCE: 2+ CATCHES", "text": "2+ receptions in all 11 games this season (avg 4.1)."},
+  "notes": [
+    {"e": "🔥", "t": "STREAK · LA", "h": "RAMS WON 5", "d": "Five straight wins into TNF"},
+    {"e": "🎯", "t": "ARM · LA", "h": "STAFFORD 19 TD", "d": "2,763 pass yds this season"},
+    {"e": "💪", "t": "WEAPON · LA", "h": "NACUA 715 YDS", "d": "Rams' receiving yards leader"},
+    {"e": "🚑", "t": "INJURY · KC", "h": "WALKER (GROIN)", "d": "Listed out on injury report"}
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-01", "sport": "basketball", "seed": 4417,
+  "live": "NBA · TUESDAY NIGHT", "hook": ["BRUNSON", "17 FOR 17"],
+  "time": "8:00 PM ET", "network": "NBC · PEACOCK", "venue": "UNITED CENTER", "venuePhoto": "", "photoCredit": "",
+  "away": {"name": "Knicks", "city": "New York", "abbr": "NYK", "rec": "12-8", "color": "#006BB6", "color2": "#F58426"},
+  "home": {"name": "Bulls", "city": "Chicago", "abbr": "CHI", "rec": "7-12", "color": "#CE1141", "color2": "#FFFFFF"},
+  "p1": {"team": "away", "pos": "GUARD", "first": "JALEN", "last": "BRUNSON", "stat": "26.5 PPG", "sub": ["5.9 APG this season", "38 pts at CHI on 10/29"]},
+  "p2": {"team": "home", "pos": "FORWARD", "first": "MATAS", "last": "BUZELIS", "stat": "15.6 PPG", "sub": ["4.8 RPG this season", "Bulls 7-12 entering"]},
+  "nugget": {"hit": 17, "total": 17, "player": "JALEN BRUNSON", "head": "BRUNSON: 19+ POINTS", "text": "19+ points in 17 of 17 games on his log through 11/23. High: 38 at CHI."},
+  "notes": [
+    {"e": "🔥", "t": "HOT HAND · NYK", "h": "BRUNSON 38", "d": "Season high at Chicago 10/29"},
+    {"e": "💪", "t": "GLASS · NYK", "h": "TOWNS 13.9 RPG", "d": "10+ boards in 15 of 15 games"},
+    {"e": "📜", "t": "SERIES · NYK", "h": "2-0 VS CHI", "d": "Won 133-127 and 135-105"},
+    {"e": "🚑", "t": "INJURY · CHI", "h": "POWELL OUT", "d": "Wilson out; Giddey day-to-day"}
+  ]
+}
