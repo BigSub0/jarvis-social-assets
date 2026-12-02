@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-02", "sport": "basketball", "seed": 6203,
+  "live": "NBA · WEDNESDAY NIGHT", "hook": ["MAXEY", "21 FOR 21"],
+  "time": "7:00 PM ET", "network": "NBA TV", "venue": "XFINITY MOBILE ARENA", "venuePhoto": "assets/venues/xfinity-mobile-arena.jpg", "photoCredit": "Photo: Peetlesnumber1 · CC BY-SA 4.0 · Wikimedia Commons (cropped, edited)",
+  "away": {"name": "Nuggets", "city": "Denver", "abbr": "DEN", "rec": "11-8", "color": "#0E2240", "color2": "#FEC524"},
+  "home": {"name": "76ers", "city": "Philadelphia", "abbr": "PHI", "rec": "17-5", "color": "#006BB6", "color2": "#ED174C"},
+  "p1": {"team": "away", "pos": "CENTER", "first": "NIKOLA", "last": "JOKIC", "stat": "24.4 PPG", "sub": ["36.9 min a game", "Murray adds 25.9 PPG"]},
+  "p2": {"team": "home", "pos": "GUARD", "first": "TYRESE", "last": "MAXEY", "stat": "25.1 PPG", "sub": ["29 pts vs MEM last night", "14+ pts in 21 of 21"]},
+  "nugget": {"hit": 21, "total": 21, "player": "TYRESE MAXEY", "head": "MAXEY: 14+ POINTS", "text": "14+ points in all 21 games this season (avg 25.1). Season high: 38 at Charlotte."},
+  "notes": [
+    {"e": "🔥", "t": "HOT HAND · PHI", "h": "MAXEY 29", "d": "Led 103-97 win over Memphis"},
+    {"e": "👑", "t": "VETERAN · PHI", "h": "LEBRON 20", "d": "20 pts vs Memphis last night"},
+    {"e": "💪", "t": "GLASS · PHI", "h": "EMBIID 14/11", "d": "Double-double vs Memphis"},
+    {"e": "🚑", "t": "INJURY · PHI", "h": "BROWN OUT", "d": "Hamstring; Wade also out"}
+  ]
+}

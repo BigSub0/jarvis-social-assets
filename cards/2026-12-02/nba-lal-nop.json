@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-02", "sport": "basketball", "seed": 8817,
+  "live": "NBA · WEDNESDAY NIGHT", "hook": ["LUKA", "19 FOR 19"],
+  "time": "8:00 PM ET", "network": "NBA LEAGUE PASS", "venue": "SMOOTHIE KING CENTER", "venuePhoto": "", "photoCredit": "",
+  "away": {"name": "Lakers", "city": "Los Angeles", "abbr": "LAL", "rec": "16-5", "color": "#552583", "color2": "#FDB927"},
+  "home": {"name": "Pelicans", "city": "New Orleans", "abbr": "NOP", "rec": "7-15", "color": "#0C2340", "color2": "#C8102E"},
+  "p1": {"team": "away", "pos": "GUARD", "first": "LUKA", "last": "DONCIC", "stat": "35.8 PPG", "sub": ["7.7 APG this season", "23+ pts in 19 of 19"]},
+  "p2": {"team": "home", "pos": "FORWARD", "first": "ZION", "last": "WILLIAMSON", "stat": "34 PTS", "sub": ["Season high at Sacramento", "Plus 12 rebounds"]},
+  "nugget": {"hit": 19, "total": 19, "player": "LUKA DONCIC", "head": "DONCIC: 23+ POINTS", "text": "23+ points in all 19 games this season (avg 35.8). Season high: 53 vs Portland."},
+  "notes": [
+    {"e": "🔥", "t": "HOT HAND · LAL", "h": "LUKA 38", "d": "38 pts in win at Memphis"},
+    {"e": "🎯", "t": "SNIPER · LAL", "h": "REAVES 41.8%", "d": "From three, 24.1 PPG"},
+    {"e": "💪", "t": "GLASS · LAL", "h": "KESSLER 11.2", "d": "Rebounds per game"},
+    {"e": "🚑", "t": "INJURY · NOP", "h": "JONES Q", "d": "Knee; Murphy probable"}
+  ]
+}
