@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-01",
-  "updated": "2026-12-01T04:48:59-05:00",
+  "date": "2026-12-02",
+  "updated": "2026-12-02T04:46:36-05:00",
   "cards": [
-    {"slot": "pm", "post_time_et": "2026-12-01T19:00:00-05:00", "league": "NBA", "game": "Knicks at Bulls", "away": "NYK", "home": "CHI", "start_et": "2026-12-01T20:00:00-05:00", "look": "hud", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-01/nba-nyk-chi.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-01/nba-nyk-chi.mp4", "nugget": "Jalen Brunson: 19+ points in 17 of 17 games"},
-    {"slot": "am", "post_time_et": "2026-12-01T07:00:00-05:00", "league": "NFL", "game": "Chiefs at Rams", "away": "KC", "home": "LA", "start_et": "2026-12-03T20:15:00-05:00", "look": "stadium", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-01/nfl-kc-la.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-01/nfl-kc-la.mp4", "nugget": "Travis Kelce: 2+ receptions in 11 of 11 games"}
+    {"slot": "pm", "post_time_et": "2026-12-02T19:00:00-05:00", "league": "NBA", "game": "Lakers at Pelicans", "away": "LAL", "home": "NOP", "start_et": "2026-12-02T20:00:00-05:00", "look": "mixtape", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-02/nba-lal-nop.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-02/nba-lal-nop.mp4", "nugget": "Luka Doncic: 23+ points in 19 of 19 games"},
+    {"slot": "am", "post_time_et": "2026-12-02T07:00:00-05:00", "league": "NBA", "game": "Nuggets at 76ers", "away": "DEN", "home": "PHI", "start_et": "2026-12-02T19:00:00-05:00", "look": "magazine", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-02/nba-den-phi.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-02/nba-den-phi.mp4", "nugget": "Tyrese Maxey: 14+ points in 21 of 21 games"}
   ]
 }
