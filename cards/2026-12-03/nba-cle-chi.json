@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-03", "sport": "basketball", "seed": 5530,
+  "live": "NBA · THURSDAY NIGHT", "hook": ["MITCHELL", "16 OF 20"],
+  "time": "8:00 PM ET", "network": "NBA TV", "venue": "UNITED CENTER", "venuePhoto": "", "photoCredit": "",
+  "away": {"name": "Cavaliers", "city": "Cleveland", "abbr": "CLE", "rec": "9-12", "color": "#860038", "color2": "#FDBB30"},
+  "home": {"name": "Bulls", "city": "Chicago", "abbr": "CHI", "rec": "8-12", "color": "#CE1141", "color2": "#000000"},
+  "p1": {"team": "away", "pos": "GUARD", "first": "DONOVAN", "last": "MITCHELL", "stat": "25.2 PPG", "sub": ["5.2 APG this season", "39 pts vs CHI on Nov 16"]},
+  "p2": {"team": "home", "pos": "FORWARD", "first": "MATAS", "last": "BUZELIS", "stat": "16.5 PPG", "sub": ["21.6 PPG in last 5 games", "Bulls have won 4 straight"]},
+  "nugget": {"hit": 16, "total": 20, "player": "DONOVAN MITCHELL", "head": "MITCHELL: 20+ POINTS", "text": "20+ points in 16 of 20 games this season (avg 25.2)."},
+  "notes": [
+    {"e": "🔥", "t": "STREAK · CHI", "h": "BULLS WON 4", "d": "7-3 in their last 10"},
+    {"e": "🎯", "t": "SNIPER · CHI", "h": "J. SMITH 6 3PM", "d": "26 pts, tied career high"},
+    {"e": "💪", "t": "DIMES · CHI", "h": "GIDDEY 9.4", "d": "Assists per game"},
+    {"e": "🚑", "t": "INJURY · CLE", "h": "MOBLEY OUT", "d": "Toe; Harden day-to-day"}
+  ]
+}
