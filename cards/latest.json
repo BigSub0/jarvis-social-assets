@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-03",
-  "updated": "2026-12-03T04:52:43-05:00",
+  "date": "2026-12-04",
+  "updated": "2026-12-04T04:48:46-05:00",
   "cards": [
-    {"slot": "pm", "post_time_et": "2026-12-03T19:00:00-05:00", "league": "NBA", "game": "Cavaliers at Bulls", "away": "CLE", "home": "CHI", "start_et": "2026-12-03T20:00:00-05:00", "look": "neon", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-03/nba-cle-chi.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-03/nba-cle-chi.mp4", "nugget": "Donovan Mitchell: 20+ points in 16 of 20 games"},
-    {"slot": "am", "post_time_et": "2026-12-03T07:00:00-05:00", "league": "NFL", "game": "Chiefs at Rams", "away": "KC", "home": "LA", "start_et": "2026-12-03T20:15:00-05:00", "look": "broadcast", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-03/nfl-kc-la.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-03/nfl-kc-la.mp4", "nugget": "Kyren Williams: 10+ carries in 11 of 11 games"}
+    {"slot": "pm", "post_time_et": "2026-12-04T19:00:00-05:00", "league": "CFB", "game": "Texas Tech at Utah", "away": "TTU", "home": "UTAH", "start_et": "2026-12-04T20:00:00-05:00", "look": "retro", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-04/cfb-ttu-utah.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-04/cfb-ttu-utah.mp4", "nugget": "Devon Dampier: 2+ total TDs in 12 of 12 games"},
+    {"slot": "am", "post_time_et": "2026-12-04T07:00:00-05:00", "league": "NBA", "game": "76ers at Hawks", "away": "PHI", "home": "ATL", "start_et": "2026-12-04T19:00:00-05:00", "look": "bold", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-04/nba-phi-atl.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-04/nba-phi-atl.mp4", "nugget": "Tyrese Maxey: 17+ points in 20 of 21 games"}
   ]
 }

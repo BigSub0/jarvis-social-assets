@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-04", "sport": "basketball", "seed": 4127,
+  "live": "NBA CUP QUARTERFINAL · EAST", "hook": ["MAXEY", "20 OF 21"],
+  "time": "7:00 PM ET", "network": "PRIME VIDEO", "venue": "STATE FARM ARENA", "venuePhoto": "", "photoCredit": "",
+  "away": {"name": "76ers", "city": "Philadelphia", "abbr": "PHI", "rec": "18-5", "color": "#006BB6", "color2": "#ED174C"},
+  "home": {"name": "Hawks", "city": "Atlanta", "abbr": "ATL", "rec": "13-8", "color": "#E03A3E", "color2": "#C1D32F"},
+  "p1": {"team": "away", "pos": "GUARD", "first": "TYRESE", "last": "MAXEY", "stat": "25.1 PPG", "sub": ["5.7 APG this season", "38-pt high at Charlotte"]},
+  "p2": {"team": "home", "pos": "FORWARD", "first": "JALEN", "last": "JOHNSON", "stat": "20.7 PPG", "sub": ["9.4 RPG · 6.6 APG", "7+ reb in 17 of 18"]},
+  "nugget": {"hit": 20, "total": 21, "player": "TYRESE MAXEY", "head": "MAXEY: 17+ POINTS", "text": "17+ points in 20 of 21 games this season (avg 25.1)."},
+  "notes": [
+    {"e": "🏆", "t": "KNOCKOUT · CUP", "h": "ONE AND DONE", "d": "Winner advances to the semis"},
+    {"e": "🔥", "t": "HOT · ATL", "h": "JOHNSON 26+", "d": "26+ pts in 3 of his last 4"},
+    {"e": "📈", "t": "TOP SEED · PHI", "h": "EAST'S BEST", "d": "18-5, No. 1 in the East"},
+    {"e": "🏁", "t": "FINAL · DEC 11", "h": "INDY BOUND", "d": "Cup final at Hinkle Fieldhouse"}
+  ]
+}

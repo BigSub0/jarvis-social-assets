@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-04", "sport": "football", "seed": 5381,
+  "live": "BIG 12 CHAMPIONSHIP GAME", "hook": ["DAMPIER", "12 FOR 12"],
+  "time": "8:00 PM ET", "network": "ABC", "venue": "AT&T STADIUM", "venuePhoto": "", "photoCredit": "",
+  "away": {"name": "Red Raiders", "city": "Texas Tech", "abbr": "TTU", "rec": "11-1", "color": "#CC0000", "color2": "#000000"},
+  "home": {"name": "Utes", "city": "Utah", "abbr": "UTAH", "rec": "12-0", "color": "#BE0000", "color2": "#808080"},
+  "p1": {"team": "away", "pos": "RUNNING BACK", "first": "J'KOBY", "last": "WILLIAMS", "stat": "1,207 YDS", "sub": ["9 rush TDs this season", "7.4 yards per carry"]},
+  "p2": {"team": "home", "pos": "QUARTERBACK", "first": "DEVON", "last": "DAMPIER", "stat": "393 YDS", "sub": ["5 TDs vs West Virginia", "Utah 12-0 this season"]},
+  "nugget": {"hit": 12, "total": 12, "player": "DEVON DAMPIER", "head": "DAMPIER: 2+ TOTAL TDS", "text": "2+ total TDs (pass + rush) in all 12 games this season."},
+  "notes": [
+    {"e": "🏆", "t": "LAST EVER · BIG 12", "h": "FINAL TITLE GAME", "d": "25th and last one scheduled"},
+    {"e": "💥", "t": "DEFENSE · TTU", "h": "38 SACKS", "d": "Sixth-most in the nation"},
+    {"e": "🔁", "t": "HISTORY · TTU", "h": "3-0 ALL-TIME", "d": "Won 34-10 at Utah in 2025"},
+    {"e": "🏃", "t": "QB · TTU", "h": "CASTELLANOS", "d": "Tech 41.4 PPG in his 5 starts"}
+  ]
+}
