@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-05", "sport": "football", "seed": 8843,
+  "live": "BIG TEN CHAMPIONSHIP GAME", "hook": ["BECKER", "10 OF 12"],
+  "time": "8:00 PM ET", "network": "FOX", "venue": "LUCAS OIL STADIUM", "venuePhoto": "", "photoCredit": "",
+  "away": {"name": "Bruins", "city": "UCLA", "abbr": "UCLA", "rec": "10-2", "color": "#2D68C4", "color2": "#F2A900"},
+  "home": {"name": "Hoosiers", "city": "Indiana", "abbr": "IND", "rec": "10-2", "color": "#990000", "color2": "#EEEDEB"},
+  "p1": {"team": "away", "pos": "RUNNING BACK", "first": "WAYNE", "last": "KNIGHT", "stat": "890 YDS", "sub": ["13 rush TDs this season", "177 yds vs Purdue"]},
+  "p2": {"team": "home", "pos": "QUARTERBACK", "first": "JOSH", "last": "HOOVER", "stat": "23 TDS", "sub": ["Only 2 INTs this season", "3 TDs vs Purdue"]},
+  "nugget": {"hit": 10, "total": 12, "player": "CHARLIE BECKER", "head": "BECKER: 60+ REC YDS", "text": "60+ receiving yards in 10 of 12 games this season."},
+  "notes": [
+    {"e": "📈", "t": "MILESTONE · IU", "h": "21 YDS SHY", "d": "Of IU's season receiving mark"},
+    {"e": "🔥", "t": "HOT · IU", "h": "TD IN 3 STRAIGHT", "d": "167 and 129 yds last two"},
+    {"e": "💥", "t": "DEFENSE · IU", "h": "38 SACKS", "d": "Most in the Big Ten"},
+    {"e": "🛡️", "t": "TAKEAWAYS · UCLA", "h": "32 TAKEAWAYS", "d": "Most of any Power Four team"}
+  ]
+}

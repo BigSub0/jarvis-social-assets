@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-05", "sport": "football", "seed": 6127,
+  "live": "SEC CHAMPIONSHIP GAME", "hook": ["STOCKTON", "11 OF 12"],
+  "time": "4:00 PM ET", "network": "ABC", "venue": "MERCEDES-BENZ STADIUM", "venuePhoto": "", "photoCredit": "",
+  "away": {"name": "Longhorns", "city": "Texas", "abbr": "TEX", "rec": "10-2", "color": "#BF5700", "color2": "#FFFFFF"},
+  "home": {"name": "Bulldogs", "city": "Georgia", "abbr": "UGA", "rec": "11-1", "color": "#BA0C2F", "color2": "#000000"},
+  "p1": {"team": "away", "pos": "QUARTERBACK", "first": "ARCH", "last": "MANNING", "stat": "2,628 YDS", "sub": ["22 pass TDs this season", "Texas: 5 ranked wins"]},
+  "p2": {"team": "home", "pos": "QUARTERBACK", "first": "GUNNER", "last": "STOCKTON", "stat": "2,623 YDS", "sub": ["26 TDs, only 4 INTs", "72.9% completions"]},
+  "nugget": {"hit": 11, "total": 12, "player": "GUNNER STOCKTON", "head": "STOCKTON: 1+ PASS TD", "text": "Threw a TD pass in 11 of 12 games this season."},
+  "notes": [
+    {"e": "🏆", "t": "LAST EVER · SEC", "h": "FINAL TITLE GAME", "d": "35th and last SEC title game"},
+    {"e": "🔒", "t": "STREAK · UGA", "h": "5 GAMES, 0 INTS", "d": "No INT in his last 111 attempts"},
+    {"e": "💥", "t": "POWER · UGA", "h": "42.9 PPG", "d": "Beat Georgia Tech 63-0"},
+    {"e": "🩹", "t": "INJURY · UGA", "h": "FRAZIER ANKLE", "d": "Hurt vs GT, status unclear"}
+  ]
+}
