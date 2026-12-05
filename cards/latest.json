@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-04",
-  "updated": "2026-12-04T04:48:46-05:00",
+  "date": "2026-12-05",
+  "updated": "2026-12-05T04:45:07-05:00",
   "cards": [
-    {"slot": "pm", "post_time_et": "2026-12-04T19:00:00-05:00", "league": "CFB", "game": "Texas Tech at Utah", "away": "TTU", "home": "UTAH", "start_et": "2026-12-04T20:00:00-05:00", "look": "retro", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-04/cfb-ttu-utah.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-04/cfb-ttu-utah.mp4", "nugget": "Devon Dampier: 2+ total TDs in 12 of 12 games"},
-    {"slot": "am", "post_time_et": "2026-12-04T07:00:00-05:00", "league": "NBA", "game": "76ers at Hawks", "away": "PHI", "home": "ATL", "start_et": "2026-12-04T19:00:00-05:00", "look": "bold", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-04/nba-phi-atl.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-04/nba-phi-atl.mp4", "nugget": "Tyrese Maxey: 17+ points in 20 of 21 games"}
+    {"slot": "pm", "post_time_et": "2026-12-05T19:00:00-05:00", "league": "CFB", "game": "UCLA at Indiana", "away": "UCLA", "home": "IND", "start_et": "2026-12-05T20:00:00-05:00", "look": "hud", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-05/cfb-ucla-ind.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-05/cfb-ucla-ind.mp4", "nugget": "Charlie Becker: 60+ receiving yards in 10 of 12 games"},
+    {"slot": "am", "post_time_et": "2026-12-05T07:00:00-05:00", "league": "CFB", "game": "Texas at Georgia", "away": "TEX", "home": "UGA", "start_et": "2026-12-05T16:00:00-05:00", "look": "stadium", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-05/cfb-tex-uga.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-05/cfb-tex-uga.mp4", "nugget": "Gunner Stockton: 1+ passing TD in 11 of 12 games"}
   ]
 }
