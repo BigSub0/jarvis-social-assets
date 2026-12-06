@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-06", "sport": "football", "seed": 8820,
+  "live": "SUNDAY NIGHT FOOTBALL · WEEK 13", "hook": ["STROUD", "ON FIRE"],
+  "time": "8:20 PM ET", "network": "NBC", "venue": "ACRISURE STADIUM", "venuePhoto": "", "photoCredit": "",
+  "away": {"name": "Texans", "city": "Houston", "abbr": "HOU", "rec": "5-6", "color": "#03202F", "color2": "#A71930"},
+  "home": {"name": "Steelers", "city": "Pittsburgh", "abbr": "PIT", "rec": "7-4", "color": "#FFB612", "color2": "#101820"},
+  "p1": {"team": "away", "pos": "QUARTERBACK", "first": "C.J.", "last": "STROUD", "stat": "24 TD · 4 INT", "sub": ["3,002 pass yds this season", "2+ TDs in 6 straight"]},
+  "p2": {"team": "home", "pos": "QUARTERBACK", "first": "MASON", "last": "RUDOLPH", "stat": "9-5-1", "sub": ["Record as Steelers starter", "142 yds, 1 TD last game"]},
+  "nugget": {"hit": 8, "total": 11, "player": "C.J. STROUD", "head": "STROUD: 2+ PASS TDS", "text": "2+ TD passes in 8 of 11 games, including 6 straight."},
+  "notes": [
+    {"e": "💥", "t": "SACK KING · HOU", "h": "ANDERSON 11.5", "d": "League-high sacks this season"},
+    {"e": "🛡️", "t": "TAKEAWAYS · PIT", "h": "+8 TO DIFF", "d": "9 INTs, 8 fumble recoveries"},
+    {"e": "🌧️", "t": "WEATHER · PIT", "h": "RAIN LIKELY", "d": "75% chance at kickoff, 57°"},
+    {"e": "🚑", "t": "INJURY · HOU", "h": "BOUTTE OUT", "d": "Harrison Jr., Dell questionable"}
+  ]
+}
