@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-05",
-  "updated": "2026-12-05T04:45:07-05:00",
+  "date": "2026-12-06",
+  "updated": "2026-12-06T04:42:07-05:00",
   "cards": [
-    {"slot": "pm", "post_time_et": "2026-12-05T19:00:00-05:00", "league": "CFB", "game": "UCLA at Indiana", "away": "UCLA", "home": "IND", "start_et": "2026-12-05T20:00:00-05:00", "look": "hud", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-05/cfb-ucla-ind.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-05/cfb-ucla-ind.mp4", "nugget": "Charlie Becker: 60+ receiving yards in 10 of 12 games"},
-    {"slot": "am", "post_time_et": "2026-12-05T07:00:00-05:00", "league": "CFB", "game": "Texas at Georgia", "away": "TEX", "home": "UGA", "start_et": "2026-12-05T16:00:00-05:00", "look": "stadium", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-05/cfb-tex-uga.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-05/cfb-tex-uga.mp4", "nugget": "Gunner Stockton: 1+ passing TD in 11 of 12 games"}
+    {"slot": "pm", "post_time_et": "2026-12-06T19:00:00-05:00", "league": "NFL", "game": "Texans at Steelers", "away": "HOU", "home": "PIT", "start_et": "2026-12-06T20:20:00-05:00", "look": "mixtape", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-06/nfl-hou-pit.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-06/nfl-hou-pit.mp4", "nugget": "C.J. Stroud: 2+ passing TDs in 8 of 11 games"},
+    {"slot": "am", "post_time_et": "2026-12-06T07:00:00-05:00", "league": "NFL", "game": "Lions at Falcons", "away": "DET", "home": "ATL", "start_et": "2026-12-06T13:00:00-05:00", "look": "magazine", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-06/nfl-det-atl.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-06/nfl-det-atl.mp4", "nugget": "Jahmyr Gibbs: 14+ rushing attempts in 11 of 11 games (avg 22.1)"}
   ]
 }
