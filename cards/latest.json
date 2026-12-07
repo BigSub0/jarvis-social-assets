@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-06",
-  "updated": "2026-12-06T04:42:07-05:00",
+  "date": "2026-12-07",
+  "updated": "2026-12-07T04:44:15-05:00",
   "cards": [
-    {"slot": "pm", "post_time_et": "2026-12-06T19:00:00-05:00", "league": "NFL", "game": "Texans at Steelers", "away": "HOU", "home": "PIT", "start_et": "2026-12-06T20:20:00-05:00", "look": "mixtape", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-06/nfl-hou-pit.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-06/nfl-hou-pit.mp4", "nugget": "C.J. Stroud: 2+ passing TDs in 8 of 11 games"},
-    {"slot": "am", "post_time_et": "2026-12-06T07:00:00-05:00", "league": "NFL", "game": "Lions at Falcons", "away": "DET", "home": "ATL", "start_et": "2026-12-06T13:00:00-05:00", "look": "magazine", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-06/nfl-det-atl.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-06/nfl-det-atl.mp4", "nugget": "Jahmyr Gibbs: 14+ rushing attempts in 11 of 11 games (avg 22.1)"}
+    {"slot": "pm", "post_time_et": "2026-12-07T19:00:00-05:00", "league": "NBA", "game": "Nets at Bulls", "away": "BKN", "home": "CHI", "start_et": "2026-12-07T20:00:00-05:00", "look": "neon", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-07/nba-bkn-chi.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-07/nba-bkn-chi.mp4", "nugget": "Julius Randle: 18+ points in 5 of his last 5 games (avg 23.0)"},
+    {"slot": "am", "post_time_et": "2026-12-07T07:00:00-05:00", "league": "NFL", "game": "Cowboys at Seahawks", "away": "DAL", "home": "SEA", "start_et": "2026-12-07T20:15:00-05:00", "look": "broadcast", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-07/nfl-dal-sea.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-07/nfl-dal-sea.mp4", "nugget": "Jaxon Smith-Njigba: 100+ receiving yards in 9 of 11 games (avg 122.3)"}
   ]
 }
