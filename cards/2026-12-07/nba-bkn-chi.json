@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-07", "sport": "basketball", "seed": 3391,
+  "live": "NBA · MONDAY NIGHT", "hook": ["RANDLE", "HEATING UP"],
+  "time": "8:00 PM ET", "network": "LOCAL TV", "venue": "UNITED CENTER", "venuePhoto": "", "photoCredit": "",
+  "away": {"name": "Nets", "city": "Brooklyn", "abbr": "BKN", "rec": "6-15", "color": "#000000", "color2": "#FFFFFF"},
+  "home": {"name": "Bulls", "city": "Chicago", "abbr": "CHI", "rec": "8-13", "color": "#CE1141", "color2": "#000000"},
+  "p1": {"team": "away", "pos": "FORWARD", "first": "JULIUS", "last": "RANDLE", "stat": "21.9 PPG", "sub": ["5.9 RPG · 4.6 APG", "18+ pts in 5 straight"]},
+  "p2": {"team": "home", "pos": "GUARD", "first": "JOSH", "last": "GIDDEY", "stat": "9.2 APG", "sub": ["10.3 PPG · 6.3 RPG", "Bulls 6-4 in last 10"]},
+  "nugget": {"hit": 5, "total": 5, "player": "JULIUS RANDLE", "head": "RANDLE: 18+ POINTS", "text": "18+ points in each of his last 5 games (avg 23.0)."},
+  "notes": [
+    {"e": "🚑", "t": "INJURY · CHI", "h": "POWELL OUT", "d": "Caleb Wilson also out"},
+    {"e": "🎯", "t": "SCORER · BKN", "h": "MPJ 20.3 PPG", "d": "Plus 6.8 rebounds a night"},
+    {"e": "🔥", "t": "RISING · CHI", "h": "BUZELIS 16.4", "d": "Points per game this season"},
+    {"e": "📉", "t": "SLUMP · BKN", "h": "3-7 LAST 10", "d": "Nets 5-8 on the road"}
+  ]
+}

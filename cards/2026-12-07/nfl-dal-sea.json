@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-07", "sport": "football", "seed": 7123,
+  "live": "MONDAY NIGHT FOOTBALL · WEEK 13", "hook": ["JSN'S 2K", "CHASE"],
+  "time": "8:15 PM ET", "network": "ABC / ESPN", "venue": "LUMEN FIELD", "venuePhoto": "assets/venues/lumen-field.jpg", "photoCredit": "Photo: Seaman Sarah Wilson, U.S. Coast Guard · Public domain · Wikimedia Commons (cropped, edited)",
+  "away": {"name": "Cowboys", "city": "Dallas", "abbr": "DAL", "rec": "5-7", "color": "#003594", "color2": "#869397"},
+  "home": {"name": "Seahawks", "city": "Seattle", "abbr": "SEA", "rec": "6-5", "color": "#002244", "color2": "#69BE28"},
+  "p1": {"team": "away", "pos": "WIDE RECEIVER", "first": "CEEDEE", "last": "LAMB", "stat": "1,242 YDS", "sub": ["NFL-high 95 catches", "70+ yds in 9 of 12"]},
+  "p2": {"team": "home", "pos": "WIDE RECEIVER", "first": "JAXON", "last": "SMITH-NJIGBA", "stat": "1,345 YDS", "sub": ["NFL-high receiving yards", "11 receiving TDs"]},
+  "nugget": {"hit": 9, "total": 11, "player": "JAXON SMITH-NJIGBA", "head": "JSN: 100+ REC YARDS", "text": "100+ receiving yards in 9 of 11 games (avg 122.3)."},
+  "notes": [
+    {"e": "🏈", "t": "OFFENSE · DAL", "h": "31.3 PPG", "d": "Most points per game in NFL"},
+    {"e": "🛡️", "t": "DEFENSE · SEA", "h": "NO. 1 PASS D", "d": "Fewest pass yards allowed"},
+    {"e": "💥", "t": "PASS RUSH · DAL", "h": "Q. WILLIAMS 9.0", "d": "Tied for most sacks by a DT"},
+    {"e": "📈", "t": "HISTORY · DAL", "h": "DAK 5-0", "d": "Career vs No. 1 pass defenses"}
+  ]
+}
