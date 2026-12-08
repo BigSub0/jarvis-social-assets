@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-08", "sport": "basketball", "seed": 9264,
+  "live": "NBA CUP · WEST SEMIFINAL", "hook": ["WEMBY", "UNLEASHED"],
+  "time": "9:30 PM ET", "network": "PRIME VIDEO", "venue": "FEDEXFORUM", "venuePhoto": "", "photoCredit": "",
+  "away": {"name": "Spurs", "city": "San Antonio", "abbr": "SAS", "rec": "19-5", "color": "#000000", "color2": "#C4CED4"},
+  "home": {"name": "Grizzlies", "city": "Memphis", "abbr": "MEM", "rec": "16-8", "color": "#5D76A9", "color2": "#12173F"},
+  "p1": {"team": "away", "pos": "CENTER", "first": "VICTOR", "last": "WEMBANYAMA", "stat": "31.4 PPG", "sub": ["12.2 RPG · 3.7 BPG", "40 pts in Cup QF"]},
+  "p2": {"team": "home", "pos": "GUARD", "first": "TY", "last": "JEROME", "stat": "21.9 PPG", "sub": ["4.8 APG · 3.4 RPG", "Game-time decision"]},
+  "nugget": {"hit": 18, "total": 22, "player": "VICTOR WEMBANYAMA", "head": "WEMBY: 25+ POINTS", "text": "25+ points in 18 of 22 games this season (avg 31.4)."},
+  "notes": [
+    {"e": "🏀", "t": "RECORD · SAS", "h": "19-5", "d": "First in the West"},
+    {"e": "💥", "t": "CUP QF · SAS", "h": "HARPER 31", "d": "Fox triple-double at Dallas"},
+    {"e": "🎯", "t": "CUP QF · MEM", "h": "SPENCER 24", "d": "Five 3s in win at Portland"},
+    {"e": "🚑", "t": "INJURY · MEM", "h": "BOOZER OUT", "d": "Jerome, Coward questionable"}
+  ]
+}

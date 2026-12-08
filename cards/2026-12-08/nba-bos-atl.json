@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-08", "sport": "basketball", "seed": 4818,
+  "live": "NBA CUP · EAST SEMIFINAL", "hook": ["ONE-POINT", "REMATCH"],
+  "time": "7:00 PM ET", "network": "PRIME VIDEO", "venue": "STATE FARM ARENA", "venuePhoto": "", "photoCredit": "",
+  "away": {"name": "Celtics", "city": "Boston", "abbr": "BOS", "rec": "15-8", "color": "#007A33", "color2": "#BA9653"},
+  "home": {"name": "Hawks", "city": "Atlanta", "abbr": "ATL", "rec": "14-8", "color": "#E03A3E", "color2": "#C1D32F"},
+  "p1": {"team": "away", "pos": "FORWARD", "first": "JAYSON", "last": "TATUM", "stat": "26.0 PPG", "sub": ["6.9 APG this season", "27 pts in Cup QF"]},
+  "p2": {"team": "home", "pos": "FORWARD", "first": "JALEN", "last": "JOHNSON", "stat": "20.8 PPG", "sub": ["9.4 RPG · 6.5 APG", "25.6 PPG last 5"]},
+  "nugget": {"hit": 19, "total": 19, "player": "JALEN JOHNSON", "head": "JOHNSON: 6+ REBOUNDS", "text": "6+ rebounds in all 19 games this season (avg 9.4)."},
+  "notes": [
+    {"e": "🏆", "t": "CUP · H2H", "h": "HAWKS 87-86", "d": "Won Nov 27 meeting in Boston"},
+    {"e": "🔥", "t": "STREAK · BOS", "h": "3 STRAIGHT W", "d": "Beat DET 117-103 in QF"},
+    {"e": "🚑", "t": "INJURY · ATL", "h": "MCCOLLUM OUT", "d": "Dort a game-time decision"},
+    {"e": "🎯", "t": "CLUTCH · ATL", "h": "WIGGINS 18", "d": "4th-quarter points vs PHI"}
+  ]
+}
