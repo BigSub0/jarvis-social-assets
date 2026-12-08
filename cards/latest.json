@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-07",
-  "updated": "2026-12-07T04:44:15-05:00",
+  "date": "2026-12-08",
+  "updated": "2026-12-08T04:47:59-05:00",
   "cards": [
-    {"slot": "pm", "post_time_et": "2026-12-07T19:00:00-05:00", "league": "NBA", "game": "Nets at Bulls", "away": "BKN", "home": "CHI", "start_et": "2026-12-07T20:00:00-05:00", "look": "neon", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-07/nba-bkn-chi.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-07/nba-bkn-chi.mp4", "nugget": "Julius Randle: 18+ points in 5 of his last 5 games (avg 23.0)"},
-    {"slot": "am", "post_time_et": "2026-12-07T07:00:00-05:00", "league": "NFL", "game": "Cowboys at Seahawks", "away": "DAL", "home": "SEA", "start_et": "2026-12-07T20:15:00-05:00", "look": "broadcast", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-07/nfl-dal-sea.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-07/nfl-dal-sea.mp4", "nugget": "Jaxon Smith-Njigba: 100+ receiving yards in 9 of 11 games (avg 122.3)"}
+    {"slot": "pm", "post_time_et": "2026-12-08T19:00:00-05:00", "league": "NBA", "game": "Spurs at Grizzlies", "away": "SAS", "home": "MEM", "start_et": "2026-12-08T21:30:00-05:00", "look": "retro", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-08/nba-sas-mem.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-08/nba-sas-mem.mp4", "nugget": "Victor Wembanyama: 25+ points in 18 of 22 games (avg 31.4)"},
+    {"slot": "am", "post_time_et": "2026-12-08T07:00:00-05:00", "league": "NBA", "game": "Celtics at Hawks", "away": "BOS", "home": "ATL", "start_et": "2026-12-08T19:00:00-05:00", "look": "bold", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-08/nba-bos-atl.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-08/nba-bos-atl.mp4", "nugget": "Jalen Johnson: 6+ rebounds in 19 of 19 games (avg 9.4)"}
   ]
 }
