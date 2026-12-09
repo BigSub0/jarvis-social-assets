@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-09", "sport": "hockey", "seed": 7731,
+  "live": "PRIME WEDNESDAY NIGHT HOCKEY", "hook": ["MIKKO", "MACHINE"],
+  "time": "7:30 PM ET", "network": "PRIME VIDEO", "venue": "AMERICAN AIRLINES CENTER", "venuePhoto": "", "photoCredit": "",
+  "away": {"name": "Maple Leafs", "city": "Toronto", "abbr": "TOR", "rec": "11-15-5", "color": "#00205B", "color2": "#FFFFFF"},
+  "home": {"name": "Stars", "city": "Dallas", "abbr": "DAL", "rec": "18-9-2", "color": "#006847", "color2": "#8F8F8C"},
+  "p1": {"team": "away", "pos": "CENTER", "first": "AUSTON", "last": "MATTHEWS", "stat": "37 PTS", "sub": ["15 G · 22 A, team best", "PP goal vs Florida"]},
+  "p2": {"team": "home", "pos": "RIGHT WING", "first": "MIKKO", "last": "RANTANEN", "stat": "37 PTS", "sub": ["15 G · 22 A, team best", "2 G, 1 A at Vancouver"]},
+  "nugget": {"hit": 13, "total": 14, "player": "MIKKO RANTANEN", "head": "RANTANEN: 1+ POINT", "text": "A point in 13 of 14 road games this season."},
+  "notes": [
+    {"e": "🔥", "t": "STREAK · DAL", "h": "10 STRAIGHT", "d": "Rantanen road point streak"},
+    {"e": "🧱", "t": "MILESTONE · DAL", "h": "OETTINGER 200", "d": "200th win in 328 games"},
+    {"e": "⭐", "t": "ROOKIE · TOR", "h": "MCKENNA HEATER", "d": "5-game point streak, Dec 3"},
+    {"e": "🚑", "t": "INJURY · TOR", "h": "TANEV OUT", "d": "Domi, Wood also sidelined"}
+  ]
+}

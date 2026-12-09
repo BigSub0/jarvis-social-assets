@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-09", "sport": "football", "seed": 1410,
+  "live": "THURSDAY NIGHT FOOTBALL · WEEK 14", "hook": ["JEFFERSON", "11 FOR 11"],
+  "time": "THU 8:15 PM ET", "network": "PRIME VIDEO", "venue": "GILLETTE STADIUM", "venuePhoto": "", "photoCredit": "",
+  "away": {"name": "Vikings", "city": "Minnesota", "abbr": "MIN", "rec": "9-3", "color": "#4F2683", "color2": "#FFC62F"},
+  "home": {"name": "Patriots", "city": "New England", "abbr": "NE", "rec": "7-5", "color": "#002244", "color2": "#C60C30"},
+  "p1": {"team": "away", "pos": "WIDE RECEIVER", "first": "JUSTIN", "last": "JEFFERSON", "stat": "846 YDS", "sub": ["5 TD catches in 2026", "13 rec, 219 yds in Wk 13"]},
+  "p2": {"team": "home", "pos": "QUARTERBACK", "first": "TOMMY", "last": "DEVITO", "stat": "265 YDS", "sub": ["2 TD in Week 13 start", "Starting for injured Maye"]},
+  "nugget": {"hit": 11, "total": 11, "player": "JUSTIN JEFFERSON", "head": "JEFFERSON: 2+ CATCHES", "text": "2+ receptions in 11 of 11 games (avg 6.2)."},
+  "notes": [
+    {"e": "🔥", "t": "HOT HAND · MIN", "h": "JJ 13 CATCHES", "d": "219 yds, 1 TD in Week 13"},
+    {"e": "🏃", "t": "WORKHORSE · MIN", "h": "MASON 8 FOR 8", "d": "6+ carries every game"},
+    {"e": "🏈", "t": "QB · MIN", "h": "COUSINS IS BACK", "d": "Acquired at trade deadline"},
+    {"e": "🚑", "t": "INJURY · NE", "h": "MAYE OUT", "d": "Fibula; A.J. Brown on IR"}
+  ]
+}
