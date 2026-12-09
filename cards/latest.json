@@ -2,7 +2,7 @@
   "date": "2026-12-09",
   "updated": "2026-12-09T04:50:02-05:00",
   "cards": [
-    {"slot": "pm", "post_time_et": "2026-12-09T19:00:00-05:00", "league": "NHL", "game": "Maple Leafs at Stars", "away": "TOR", "home": "DAL", "start_et": "2026-12-09T19:30:00-05:00", "look": "hud", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-09/nhl-tor-dal.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-09/nhl-tor-dal.mp4", "nugget": "Mikko Rantanen: 1+ point in 13 of 14 road games"},
+    {"slot": "pm", "post_time_et": "2026-12-09T19:00:00-05:00", "league": "NHL", "game": "Maple Leafs at Stars", "away": "TOR", "home": "DAL", "start_et": "2026-12-09T19:30:00-05:00", "look": "hud", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-09/nhl-tor-dal-sample.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-09/nhl-tor-dal-sample.mp4", "nugget": "Mikko Rantanen: 1+ point in 13 of 14 road games"},
     {"slot": "am", "post_time_et": "2026-12-09T07:00:00-05:00", "league": "NFL", "game": "Vikings at Patriots", "away": "MIN", "home": "NE", "start_et": "2026-12-10T20:15:00-05:00", "look": "stadium", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-09/nfl-min-ne.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-09/nfl-min-ne.mp4", "nugget": "Justin Jefferson: 2+ receptions in 11 of 11 games (avg 6.2)"}
   ]
 }
