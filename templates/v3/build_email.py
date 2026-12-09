@@ -51,7 +51,7 @@ def main():
 <tr><td style="padding:14px 0 0;font:16px/1.5 Arial,sans-serif;color:#ebeff5">{esc(intro)}Here's today's free research for {esc(games)}.</td></tr>
 {rows}
 <tr><td style="padding:22px 0 8px" align="center"><a href="{utm('breakdown')}" style="display:inline-block;background:#7adeff;color:#0b0e14;font:700 17px Arial,sans-serif;text-decoration:none;padding:14px 26px;border-radius:40px">See today's free breakdown</a></td></tr>
-<tr><td style="padding:6px 0 18px" align="center"><a href="{utm('trial')}" style="display:inline-block;background:#b8eb6b;color:#0b0e14;font:700 17px Arial,sans-serif;text-decoration:none;padding:14px 26px;border-radius:40px">Start your free month</a></td></tr>
+<tr><td style="padding:6px 0 18px" align="center"><a href="{utm('sample')}" style="display:inline-block;background:#b8eb6b;color:#0b0e14;font:700 17px Arial,sans-serif;text-decoration:none;padding:14px 26px;border-radius:40px">Free 2-card research sample</a></td></tr>
 <tr><td style="font:12px/1.5 Arial,sans-serif;color:#8a94a6;border-top:1px solid #2b3645;padding-top:14px">
 Research only: historical stats and estimates, not predictions or guarantees.<br>
 jarvissportsai.com · {ADDRESS}<br>
@@ -59,7 +59,7 @@ jarvissportsai.com · {ADDRESS}<br>
 </table></td></tr></table></body></html>"""
     text = (f"JARVIS SPORTS AI\n\n{intro}Today's free research for {games}.\n\n"
             + "\n".join(f"{c['league']} · {c['game']}\n📊 JARVIS Safe Sheet: {c['nugget']}\n" for c in cards)
-            + f"\nSee today's free breakdown: {utm('breakdown')}\nStart your free month: {utm('trial')}\n\n"
+            + f"\nSee today's free breakdown: {utm('breakdown')}\nFree 2-card research sample at jarvissportsai.com: {utm('sample')}\n\n"
             f"Research only: historical stats and estimates, not predictions or guarantees.\njarvissportsai.com · {ADDRESS}\nUnsubscribe: {a.unsubscribe_url}\n")
     out = pathlib.Path(a.out); out.mkdir(parents=True, exist_ok=True)
     (out / "email.html").write_text(body); (out / "email.txt").write_text(text)
