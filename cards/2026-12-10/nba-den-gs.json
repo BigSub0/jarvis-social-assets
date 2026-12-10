@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-10", "sport": "basketball", "seed": 5108,
+  "live": "THURSDAY NIGHT NBA", "hook": ["JOKIC", "16 OF 21"],
+  "time": "10:00 PM ET", "network": "", "venue": "CHASE CENTER", "venuePhoto": "", "photoCredit": "",
+  "away": {"name": "Nuggets", "city": "Denver", "abbr": "DEN", "rec": "12-9", "color": "#0E2240", "color2": "#FEC524"},
+  "home": {"name": "Warriors", "city": "Golden State", "abbr": "GS", "rec": "12-10", "color": "#1D428A", "color2": "#FFC72C"},
+  "p1": {"team": "away", "pos": "CENTER", "first": "NIKOLA", "last": "JOKIC", "stat": "24.3 PPG", "sub": ["11.2 REB · 9.0 AST", "30-13-10 vs SAC Dec 6"]},
+  "p2": {"team": "home", "pos": "SEASON SERIES", "first": "GOLDEN STATE", "last": "WARRIORS", "stat": "1-0", "sub": ["Won 134-114 at DEN Oct 26", "12-10 this season"]},
+  "nugget": {"hit": 16, "total": 21, "player": "NIKOLA JOKIC", "head": "JOKIC: 8+ ASSISTS", "text": "8+ assists in 16 of 21 games (avg 9.0)."},
+  "notes": [
+    {"e": "🔥", "t": "STREAK · DEN", "h": "BACK-TO-BACK", "d": "Triple-dubs Dec 2, Dec 6"},
+    {"e": "🧮", "t": "TRIPLE-DUBS · DEN", "h": "6 THIS SEASON", "d": "Jokic, in 21 games"},
+    {"e": "⚔️", "t": "REMATCH · GS", "h": "GS 134-114", "d": "Won Oct 26 in Denver"},
+    {"e": "📈", "t": "FORM · DEN", "h": "7TH IN WEST", "d": "Beat SAC 115-102 Dec 6"}
+  ]
+}
