@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-10",
-  "updated": "2026-12-10T04:48:49-05:00",
+  "date": "2026-12-11",
+  "updated": "2026-12-11T04:44:39-05:00",
   "cards": [
-    {"slot": "pm", "post_time_et": "2026-12-10T19:00:00-05:00", "league": "NBA", "game": "Nuggets at Warriors", "away": "DEN", "home": "GS", "start_et": "2026-12-10T22:00:00-05:00", "look": "mixtape", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-10/nba-den-gs.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-10/nba-den-gs.mp4", "nugget": "Nikola Jokic: 8+ assists in 16 of 21 games (avg 9.0)"},
-    {"slot": "am", "post_time_et": "2026-12-10T07:00:00-05:00", "league": "NFL", "game": "Vikings at Patriots", "away": "MIN", "home": "NE", "start_et": "2026-12-10T20:15:00-05:00", "look": "magazine", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-10/nfl-min-ne.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-10/nfl-min-ne.mp4", "nugget": "Justin Jefferson: 2+ receptions in 11 of 11 games (avg 6.18)"}
+    {"slot": "pm", "post_time_et": "2026-12-11T19:00:00-05:00", "league": "NBA", "game": "Spurs at Celtics", "away": "SA", "home": "BOS", "start_et": "2026-12-11T20:00:00-05:00", "look": "neon", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-11/nba-sa-bos.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-11/nba-sa-bos.mp4", "nugget": "Victor Wembanyama: 20+ points in 20 of 23 games (avg 31.6)"},
+    {"slot": "am", "post_time_et": "2026-12-11T07:00:00-05:00", "league": "NFL", "game": "Buccaneers at Ravens", "away": "TB", "home": "BAL", "start_et": "2026-12-13T13:00:00-05:00", "look": "broadcast", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-11/nfl-tb-bal.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-11/nfl-tb-bal.mp4", "nugget": "Bucky Irving: 40+ rush + rec yards in 12 of 12 games (avg 108.83)"}
   ]
 }
