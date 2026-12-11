@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-11", "sport": "basketball", "seed": 9263,
+  "live": "NBA CUP CHAMPIONSHIP", "hook": ["WEMBY", "20 OF 23"],
+  "time": "8:00 PM ET", "network": "PRIME VIDEO", "venue": "HINKLE FIELDHOUSE", "venuePhoto": "", "photoCredit": "",
+  "away": {"name": "Spurs", "city": "San Antonio", "abbr": "SA", "rec": "20-5", "color": "#000000", "color2": "#C4CED4"},
+  "home": {"name": "Celtics", "city": "Boston", "abbr": "BOS", "rec": "16-8", "color": "#007A33", "color2": "#BA9653"},
+  "p1": {"team": "away", "pos": "CENTER", "first": "VICTOR", "last": "WEMBANYAMA", "stat": "35 PTS", "sub": ["14 REB · 3 BLK in semifinal", "40 PTS vs BOS on Nov 29"]},
+  "p2": {"team": "home", "pos": "FORWARD", "first": "JAYSON", "last": "TATUM", "stat": "33 PTS", "sub": ["10 REB in semifinal win", "Beat Atlanta 111-97"]},
+  "nugget": {"hit": 20, "total": 23, "player": "VICTOR WEMBANYAMA", "head": "WEMBY: 20+ POINTS", "text": "20+ points in 20 of 23 games (avg 31.6)."},
+  "notes": [
+    {"e": "⚔️", "t": "REMATCH · SA", "h": "SA BY 21", "d": "Won 126-105 on Nov 29"},
+    {"e": "🏆", "t": "CUP · SA", "h": "2ND STRAIGHT", "d": "Back in the Cup final"},
+    {"e": "🔥", "t": "STREAK · BOS", "h": "4 STRAIGHT W", "d": "Celtics' current win run"},
+    {"e": "🚑", "t": "INJURY · SA", "h": "HARPER ANKLE", "d": "Left semi early; Johnson too"}
+  ]
+}

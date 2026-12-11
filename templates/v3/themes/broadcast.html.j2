@@ -49,7 +49,7 @@ body{font-family:Saira,sans-serif}
 {% block body %}
 <div class="split"></div><div class="ga">{{ d.away.abbr }}</div><div class="gb">{{ d.home.abbr }}</div><div class="sweep"></div>
 <div class="content">
-  <div class="top">{{ wordmark(92) }}<div class="bug"><i></i>LIVE TONIGHT</div></div>
+  <div class="top">{{ wordmark(92) }}<div class="bug"><i></i>{{ d.bug or "LIVE TONIGHT" }}</div></div>
   <div class="score">
     <div class="tm" style="background:var(--a)"><span>{{ d.away.abbr }}</span><small>{{ d.away.rec }}</small></div>
     <div class="c"><b>{{ d.time }}</b><span class="fit">{{ d.network }}</span></div>

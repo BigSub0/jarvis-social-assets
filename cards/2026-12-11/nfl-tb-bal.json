@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-11",
+  "sport": "football",
+  "seed": 4417,
+  "live": "SUNDAY NFL · WEEK 14",
+  "hook": [
+    "BUCKY",
+    "12 FOR 12"
+  ],
+  "time": "SUN 1:00 PM ET",
+  "network": "FOX",
+  "venue": "M&T BANK STADIUM",
+  "venuePhoto": "",
+  "photoCredit": "",
+  "away": {
+    "name": "Buccaneers",
+    "city": "Tampa Bay",
+    "abbr": "TB",
+    "rec": "4-8",
+    "color": "#D50A0A",
+    "color2": "#FF7900"
+  },
+  "home": {
+    "name": "Ravens",
+    "city": "Baltimore",
+    "abbr": "BAL",
+    "rec": "4-8",
+    "color": "#241773",
+    "color2": "#9E7C0C"
+  },
+  "p1": {
+    "team": "away",
+    "pos": "RUNNING BACK",
+    "first": "BUCKY",
+    "last": "IRVING",
+    "stat": "84 YDS",
+    "sub": [
+      "30 carries + TD catch vs LAC",
+      "6 straight 100-yd scrimmage"
+    ]
+  },
+  "p2": {
+    "team": "home",
+    "pos": "QUARTERBACK",
+    "first": "JACOBY",
+    "last": "BRISSETT",
+    "stat": "251 YDS",
+    "sub": [
+      "1 TD vs Houston Nov 29",
+      "Starting for injured Lamar"
+    ]
+  },
+  "nugget": {
+    "hit": 12,
+    "total": 12,
+    "player": "BUCKY IRVING",
+    "head": "IRVING: 40+ SCRIMMAGE YDS",
+    "text": "40+ rush + rec yards in 12 of 12 games (avg 108.83)."
+  },
+  "notes": [
+    {
+      "e": "🛡️",
+      "t": "SNAPPED · TB",
+      "h": "SKID OVER",
+      "d": "Beat LAC 20-12 on Dec 6"
+    },
+    {
+      "e": "📉",
+      "t": "SKID · BAL",
+      "h": "7 STRAIGHT L",
+      "d": "Ravens' current losing run"
+    },
+    {
+      "e": "🚑",
+      "t": "INJURY · BAL",
+      "h": "LAMAR ON IR",
+      "d": "Thumb; Brissett set to start"
+    },
+    {
+      "e": "🎯",
+      "t": "DUAL THREAT · TB",
+      "h": "BAKER 2 TDS",
+      "d": "1 passing, 1 rushing vs LAC"
+    }
+  ],
+  "bug": "THIS SUNDAY"
+}
