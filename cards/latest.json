@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-11",
-  "updated": "2026-12-11T04:44:39-05:00",
+  "date": "2026-12-12",
+  "updated": "2026-12-12T04:43:36-05:00",
   "cards": [
-    {"slot": "pm", "post_time_et": "2026-12-11T19:00:00-05:00", "league": "NBA", "game": "Spurs at Celtics", "away": "SA", "home": "BOS", "start_et": "2026-12-11T20:00:00-05:00", "look": "neon", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-11/nba-sa-bos.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-11/nba-sa-bos.mp4", "nugget": "Victor Wembanyama: 20+ points in 20 of 23 games (avg 31.6)"},
-    {"slot": "am", "post_time_et": "2026-12-11T07:00:00-05:00", "league": "NFL", "game": "Buccaneers at Ravens", "away": "TB", "home": "BAL", "start_et": "2026-12-13T13:00:00-05:00", "look": "broadcast", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-11/nfl-tb-bal.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-11/nfl-tb-bal.mp4", "nugget": "Bucky Irving: 40+ rush + rec yards in 12 of 12 games (avg 108.83)"}
+    {"slot": "pm", "post_time_et": "2026-12-12T19:00:00-05:00", "league": "NBA", "game": "Knicks at Heat", "away": "NYK", "home": "MIA", "start_et": "2026-12-12T20:30:00-05:00", "look": "retro", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-12/nba-nyk-mia.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-12/nba-nyk-mia.mp4", "nugget": "Jalen Brunson: 20+ points in 20 of 24 games (avg 25.7)"},
+    {"slot": "am", "post_time_et": "2026-12-12T07:00:00-05:00", "league": "NFL", "game": "Buccaneers at Ravens", "away": "TB", "home": "BAL", "start_et": "2026-12-13T13:00:00-05:00", "look": "bold", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-12/nfl-tb-bal.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-12/nfl-tb-bal.mp4", "nugget": "Emeka Egbuka: 2+ receptions in 10 of 10 games (avg 4.5)"}
   ]
 }
