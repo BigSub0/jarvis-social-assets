@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-12", "sport": "football", "seed": 5128,
+  "live": "SUNDAY NFL · WEEK 14", "hook": ["EGBUKA", "10 FOR 10"],
+  "time": "SUN 1:00 PM ET", "network": "FOX", "venue": "M&T BANK STADIUM", "venuePhoto": "", "photoCredit": "",
+  "away": {"name": "Buccaneers", "city": "Tampa Bay", "abbr": "TB", "rec": "4-8", "color": "#D50A0A", "color2": "#FF7900"},
+  "home": {"name": "Ravens", "city": "Baltimore", "abbr": "BAL", "rec": "4-8", "color": "#241773", "color2": "#9E7C0C"},
+  "p1": {"team": "away", "pos": "RUNNING BACK", "first": "BUCKY", "last": "IRVING", "stat": "1,122 YDS", "sub": ["3rd-most rush yds in NFL", "6 straight 100-yd scrimmage"]},
+  "p2": {"team": "home", "pos": "RUNNING BACK", "first": "DERRICK", "last": "HENRY", "stat": "876 YDS", "sub": ["11 rushing TDs", "Chasing 8th 1,000-yd year"]},
+  "nugget": {"hit": 10, "total": 10, "player": "EMEKA EGBUKA", "head": "EGBUKA: 2+ RECEPTIONS", "text": "2+ catches in 10 of 10 games (avg 4.5)."},
+  "notes": [
+    {"e": "📉", "t": "SKID · BAL", "h": "7 STRAIGHT L", "d": "Ravens' current losing run"},
+    {"e": "🚑", "t": "INJURY · BAL", "h": "LAMAR ON IR", "d": "Thumb; Brissett set to start"},
+    {"e": "💥", "t": "PASS RUSH · BAL", "h": "GREEN 10 SACKS", "d": "6.5 in his last 3 games"},
+    {"e": "🧤", "t": "RECORD WATCH · TB", "h": "ANZALONE 5 INT", "d": "Ties Bucs LB season record"}
+  ],
+  "bug": "THIS SUNDAY"
+}

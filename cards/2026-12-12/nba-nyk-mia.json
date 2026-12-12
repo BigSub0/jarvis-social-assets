@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-12", "sport": "basketball", "seed": 6604,
+  "live": "SATURDAY NBA ON ABC", "hook": ["BRUNSON", "20 OF 24"],
+  "time": "8:30 PM ET", "network": "ABC", "venue": "KASEYA CENTER", "venuePhoto": "", "photoCredit": "",
+  "away": {"name": "Knicks", "city": "New York", "abbr": "NYK", "rec": "13-11", "color": "#006BB6", "color2": "#F58426"},
+  "home": {"name": "Heat", "city": "Miami", "abbr": "MIA", "rec": "15-8", "color": "#98002E", "color2": "#F9A01B"},
+  "p1": {"team": "away", "pos": "GUARD", "first": "JALEN", "last": "BRUNSON", "stat": "25.7 PPG", "sub": ["6.0 AST per game", "22 PTS in win at Charlotte"]},
+  "p2": {"team": "home", "pos": "FORWARD", "first": "GIANNIS", "last": "ANTETOKOUNMPO", "stat": "28.1 PPG", "sub": ["12.4 REB · 5.1 AST", "1.2 BLK per game"]},
+  "nugget": {"hit": 20, "total": 24, "player": "JALEN BRUNSON", "head": "BRUNSON: 20+ POINTS", "text": "20+ points in 20 of 24 games (avg 25.7)."},
+  "notes": [
+    {"e": "💥", "t": "ROUT · MIA", "h": "BY 50", "d": "Beat Cleveland 139-89 Dec 10"},
+    {"e": "🔥", "t": "OFFENSE · MIA", "h": "119.4 PPG", "d": "Most points per game in NBA"},
+    {"e": "⭐", "t": "DOUBLE-DOUBLE · NYK", "h": "KAT 33 & 10", "d": "Led 114-103 win at Charlotte"},
+    {"e": "🚑", "t": "INJURY · NYK", "h": "TWO GUARDS OUT", "d": "McBride, Clarkson sidelined"}
+  ]
+}
