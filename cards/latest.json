@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-12",
-  "updated": "2026-12-12T04:43:36-05:00",
+  "date": "2026-12-13",
+  "updated": "2026-12-13T04:43:59-05:00",
   "cards": [
-    {"slot": "pm", "post_time_et": "2026-12-12T19:00:00-05:00", "league": "NBA", "game": "Knicks at Heat", "away": "NYK", "home": "MIA", "start_et": "2026-12-12T20:30:00-05:00", "look": "retro", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-12/nba-nyk-mia.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-12/nba-nyk-mia.mp4", "nugget": "Jalen Brunson: 20+ points in 20 of 24 games (avg 25.7)"},
-    {"slot": "am", "post_time_et": "2026-12-12T07:00:00-05:00", "league": "NFL", "game": "Buccaneers at Ravens", "away": "TB", "home": "BAL", "start_et": "2026-12-13T13:00:00-05:00", "look": "bold", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-12/nfl-tb-bal.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-12/nfl-tb-bal.mp4", "nugget": "Emeka Egbuka: 2+ receptions in 10 of 10 games (avg 4.5)"}
+    {"slot": "pm", "post_time_et": "2026-12-13T19:00:00-05:00", "league": "NFL", "game": "Bills at Packers", "away": "BUF", "home": "GB", "start_et": "2026-12-13T20:20:00-05:00", "look": "hud", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-13/nfl-buf-gb.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-13/nfl-buf-gb.mp4", "nugget": "James Cook: 50+ rushing yds in 12 of 12 games (avg 102.5)"},
+    {"slot": "am", "post_time_et": "2026-12-13T07:00:00-05:00", "league": "NFL", "game": "Buccaneers at Ravens", "away": "TB", "home": "BAL", "start_et": "2026-12-13T13:00:00-05:00", "look": "stadium", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-13/nfl-tb-bal.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-13/nfl-tb-bal.mp4", "nugget": "Bucky Irving: 40+ rush + rec yds in 12 of 12 games (avg 108.8)"}
   ]
 }
