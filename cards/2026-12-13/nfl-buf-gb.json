@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-13",
+  "sport": "football",
+  "seed": 8420,
+  "live": "SUNDAY NIGHT FOOTBALL",
+  "hook": [
+    "COOK",
+    "12 FOR 12"
+  ],
+  "time": "8:20 PM ET",
+  "network": "NBC · PEACOCK",
+  "venue": "LAMBEAU FIELD",
+  "venuePhoto": "",
+  "photoCredit": "",
+  "away": {
+    "name": "Bills",
+    "city": "Buffalo",
+    "abbr": "BUF",
+    "rec": "10-2",
+    "color": "#00338D",
+    "color2": "#C60C30"
+  },
+  "home": {
+    "name": "Packers",
+    "city": "Green Bay",
+    "abbr": "GB",
+    "rec": "7-5",
+    "color": "#203731",
+    "color2": "#FFB612"
+  },
+  "p1": {
+    "team": "away",
+    "pos": "RUNNING BACK",
+    "first": "JAMES",
+    "last": "COOK",
+    "stat": "1,230 YDS",
+    "sub": [
+      "12 rushing TDs",
+      "117 yds vs Chiefs, Wk 12"
+    ]
+  },
+  "p2": {
+    "team": "home",
+    "pos": "QUARTERBACK",
+    "first": "JORDAN",
+    "last": "LOVE",
+    "stat": "3,380 YDS",
+    "sub": [
+      "3rd-most pass yds in NFL",
+      "344 yds, 3 TD vs Saints"
+    ]
+  },
+  "nugget": {
+    "hit": 12,
+    "total": 12,
+    "player": "JAMES COOK",
+    "head": "COOK: 50+ RUSH YDS",
+    "text": "50+ rushing yds in 12 of 12 games (avg 102.5)."
+  },
+  "notes": [
+    {
+      "e": "🚀",
+      "t": "DEEP SHOT · GB",
+      "h": "WATSON 1,084",
+      "d": "Rec yds, 9 TDs, 18.1 per catch"
+    },
+    {
+      "e": "🧤",
+      "t": "BALLHAWK · GB",
+      "h": "MCKINNEY 7 INT",
+      "d": "Leads the NFL"
+    },
+    {
+      "e": "💥",
+      "t": "RETURN · GB",
+      "h": "PARSONS 3 SACKS",
+      "d": "In 2 games back from surgery"
+    },
+    {
+      "e": "🏃",
+      "t": "GROUND GAME · BUF",
+      "h": "147.6 YDS/G",
+      "d": "2nd-best rushing offense"
+    }
+  ],
+  "bug": "TONIGHT"
+}
