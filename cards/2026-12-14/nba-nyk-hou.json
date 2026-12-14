@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-14", "sport": "basketball", "seed": 2214,
+  "live": "MONDAY NIGHT HOOPS", "hook": ["BRUNSON", "21 OF 25"],
+  "time": "8:30 PM ET", "network": "", "venue": "TOYOTA CENTER", "venuePhoto": "", "photoCredit": "",
+  "away": {"name": "Knicks", "city": "New York", "abbr": "NYK", "rec": "13-12", "color": "#006BB6", "color2": "#F58426"},
+  "home": {"name": "Rockets", "city": "Houston", "abbr": "HOU", "rec": "19-6", "color": "#CE1141", "color2": "#C4CED4"},
+  "p1": {"team": "away", "pos": "POINT GUARD", "first": "JALEN", "last": "BRUNSON", "stat": "25.6 PPG", "sub": ["6.0 APG · 42.7 FG%", "37 pts vs Wizards, Dec 6"]},
+  "p2": {"team": "home", "pos": "FORWARD", "first": "KEVIN", "last": "DURANT", "stat": "21.3 PPG", "sub": ["5.1 REB · 3.9 AST", "24 games played"]},
+  "nugget": {"hit": 21, "total": 25, "player": "JALEN BRUNSON", "head": "BRUNSON: 20+ PTS", "text": "20+ points in 21 of 25 games (avg 25.6)."},
+  "notes": [
+    {"e": "🏀", "t": "ENGINE · HOU", "h": "SENGUN 22.6", "d": "PPG with 9.1 reb, 7.4 ast"},
+    {"e": "🚀", "t": "OFFENSE · HOU", "h": "118.3 PPG", "d": "Rockets' scoring average"},
+    {"e": "🚑", "t": "INJURY · NYK", "h": "MCBRIDE OUT", "d": "Clarkson out; Brunson GTD"},
+    {"e": "📉", "t": "FORM · NYK", "h": "1-4 LAST 5", "d": "Lost 104-98 at Miami Sunday"}
+  ],
+  "bug": "TONIGHT"
+}

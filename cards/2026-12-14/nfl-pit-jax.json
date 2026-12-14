@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-14", "sport": "football", "seed": 1214,
+  "live": "MONDAY NIGHT FOOTBALL", "hook": ["8-4 VS 8-4", "ON MNF"],
+  "time": "8:15 PM ET", "network": "ESPN", "venue": "EVERBANK STADIUM", "venuePhoto": "", "photoCredit": "",
+  "away": {"name": "Steelers", "city": "Pittsburgh", "abbr": "PIT", "rec": "8-4", "color": "#FFB612", "color2": "#101820"},
+  "home": {"name": "Jaguars", "city": "Jacksonville", "abbr": "JAX", "rec": "8-4", "color": "#006778", "color2": "#D7A22A"},
+  "p1": {"team": "away", "pos": "RUNNING BACK", "first": "JAYLEN", "last": "WARREN", "stat": "856 YDS", "sub": ["2 rushing TDs", "Steelers' rushing leader"]},
+  "p2": {"team": "home", "pos": "QUARTERBACK", "first": "TREVOR", "last": "LAWRENCE", "stat": "2,992 YDS", "sub": ["22 TD · 10 INT", "9th in NFL pass yds"]},
+  "nugget": {"hit": 12, "total": 12, "player": "JAKOBI MEYERS", "head": "MEYERS: 20+ REC YDS", "text": "20+ receiving yds in 12 of 12 games (avg 53)."},
+  "notes": [
+    {"e": "🚑", "t": "INJURY · PIT", "h": "RODGERS OUT", "d": "Mason Rudolph gets the start"},
+    {"e": "🚑", "t": "INJURY · JAX", "h": "WASHINGTON OUT", "d": "748 rec yds; shoulder injury"},
+    {"e": "🌙", "t": "MNF · JAX", "h": "8-5 AT HOME", "d": "Jags at home on Monday nights"},
+    {"e": "💥", "t": "PASS RUSH · PIT", "h": "WATT 8 SACKS", "d": "Steelers' sack leader"}
+  ],
+  "bug": "TONIGHT"
+}
