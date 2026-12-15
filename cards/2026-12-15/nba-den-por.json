@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-15", "sport": "basketball", "seed": 2315,
+  "live": "TUESDAY LATE HOOPS", "hook": ["JOKIC", "22 OF 23"],
+  "time": "11:00 PM ET", "network": "NBC", "venue": "MODA CENTER", "venuePhoto": "", "photoCredit": "",
+  "away": {"name": "Nuggets", "city": "Denver", "abbr": "DEN", "rec": "13-10", "color": "#0E2240", "color2": "#FEC524"},
+  "home": {"name": "Trail Blazers", "city": "Portland", "abbr": "POR", "rec": "15-10", "color": "#E03A3E", "color2": "#000000"},
+  "p1": {"team": "away", "pos": "CENTER", "first": "NIKOLA", "last": "JOKIC", "stat": "23.8 PPG", "sub": ["10.7 REB · 8.9 AST", "6 triple-doubles so far"]},
+  "p2": {"team": "away", "pos": "GUARD", "first": "JAMAL", "last": "MURRAY", "stat": "25.9 PPG", "sub": ["Team-high scoring", "31 pts at Utah, Dec 12"]},
+  "nugget": {"hit": 22, "total": 23, "player": "NIKOLA JOKIC", "head": "JOKIC: 17+ PTS", "text": "17+ points in 22 of 23 games (avg 23.8)."},
+  "notes": [
+    {"e": "📉", "t": "FORM · POR", "h": "3 STRAIGHT L", "d": "First skid of the season"},
+    {"e": "🏔️", "t": "LAST MEETING", "h": "POR WON 118-110", "d": "Nov 2, in Denver"},
+    {"e": "🔥", "t": "HOT · DEN", "h": "MURRAY 31", "d": "5 threes in win at Utah"},
+    {"e": "📊", "t": "TRIPLE-DUBS · DEN", "h": "JOKIC: 6", "d": "Triple-doubles this season"}
+  ],
+  "bug": "LATE"
+}

@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-15", "sport": "basketball", "seed": 1215,
+  "live": "TUESDAY NIGHT HOOPS", "hook": ["MITCHELL", "20 OF 24"],
+  "time": "8:00 PM ET", "network": "NBC", "venue": "ROCKET ARENA", "venuePhoto": "assets/venues/rocket-arena.jpg", "photoCredit": "Photo: Erik Drost · CC BY 2.0 · Wikimedia Commons (cropped, edited)",
+  "away": {"name": "Spurs", "city": "San Antonio", "abbr": "SAS", "rec": "21-5", "color": "#000000", "color2": "#C4CED4"},
+  "home": {"name": "Cavaliers", "city": "Cleveland", "abbr": "CLE", "rec": "10-15", "color": "#860038", "color2": "#FDBB30"},
+  "p1": {"team": "away", "pos": "CENTER", "first": "VICTOR", "last": "WEMBANYAMA", "stat": "32+ PPG", "sub": ["3.2 AST per game", "46 pts vs Clippers"]},
+  "p2": {"team": "home", "pos": "GUARD", "first": "DONOVAN", "last": "MITCHELL", "stat": "25.6 PPG", "sub": ["4.5 REB · 5.1 AST", "38 pts vs Warriors, Dec 12"]},
+  "nugget": {"hit": 20, "total": 24, "player": "DONOVAN MITCHELL", "head": "MITCHELL: 20+ PTS", "text": "20+ points in 20 of 24 games (avg 25.6)."},
+  "notes": [
+    {"e": "🔥", "t": "STREAK · SAS", "h": "4 STRAIGHT W", "d": "Spurs are 21-5 this season"},
+    {"e": "📉", "t": "FORM · CLE", "h": "3 STRAIGHT L", "d": "Lost 116-106 to Warriors"},
+    {"e": "🚑", "t": "INJURY · SAS", "h": "FOX OUT", "d": "Hamstring; K. Johnson out too"},
+    {"e": "🎯", "t": "SCORING · CLE", "h": "MITCHELL 38", "d": "Points in his last game"}
+  ],
+  "bug": "TONIGHT"
+}
