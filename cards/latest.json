@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-14",
-  "updated": "2026-12-14T04:48:57-05:00",
+  "date": "2026-12-15",
+  "updated": "2026-12-15T04:50:05-05:00",
   "cards": [
-    {"slot": "pm", "post_time_et": "2026-12-14T19:00:00-05:00", "league": "NBA", "game": "Knicks at Rockets", "away": "NYK", "home": "HOU", "start_et": "2026-12-14T20:30:00-05:00", "look": "mixtape", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-14/nba-nyk-hou.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-14/nba-nyk-hou.mp4", "nugget": "Jalen Brunson: 20+ points in 21 of 25 games (avg 25.6)"},
-    {"slot": "am", "post_time_et": "2026-12-14T07:00:00-05:00", "league": "NFL", "game": "Steelers at Jaguars", "away": "PIT", "home": "JAX", "start_et": "2026-12-14T20:15:00-05:00", "look": "magazine", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-14/nfl-pit-jax.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-14/nfl-pit-jax.mp4", "nugget": "Jakobi Meyers: 20+ receiving yds in 12 of 12 games (avg 53)"}
+    {"slot": "pm", "post_time_et": "2026-12-15T19:00:00-05:00", "league": "NBA", "game": "Nuggets at Trail Blazers", "away": "DEN", "home": "POR", "start_et": "2026-12-15T23:00:00-05:00", "look": "neon", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-15/nba-den-por.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-15/nba-den-por.mp4", "nugget": "Nikola Jokic: 17+ points in 22 of 23 games (avg 23.8)"},
+    {"slot": "am", "post_time_et": "2026-12-15T07:00:00-05:00", "league": "NBA", "game": "Spurs at Cavaliers", "away": "SAS", "home": "CLE", "start_et": "2026-12-15T20:00:00-05:00", "look": "broadcast", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-15/nba-sas-cle.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-15/nba-sas-cle.mp4", "nugget": "Donovan Mitchell: 20+ points in 20 of 24 games (avg 25.6)"}
   ]
 }
