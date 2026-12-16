@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-16",
+  "sport": "basketball",
+  "seed": 1217,
+  "live": "WEDNESDAY NIGHT HOOPS",
+  "hook": [
+    "LUKA VS",
+    "THE WOLVES"
+  ],
+  "time": "9:30 PM ET",
+  "network": "ESPN",
+  "venue": "TARGET CENTER",
+  "venuePhoto": "",
+  "photoCredit": "",
+  "away": {
+    "name": "Lakers",
+    "city": "Los Angeles",
+    "abbr": "LAL",
+    "rec": "19-6",
+    "color": "#552583",
+    "color2": "#FDB927"
+  },
+  "home": {
+    "name": "Timberwolves",
+    "city": "Minnesota",
+    "abbr": "MIN",
+    "rec": "20-7",
+    "color": "#0C2340",
+    "color2": "#78BE20"
+  },
+  "p1": {
+    "team": "away",
+    "pos": "GUARD",
+    "first": "LUKA",
+    "last": "DONCIC",
+    "stat": "35.9 PPG",
+    "sub": [
+      "7.9 APG · 6.8 RPG",
+      "53 pts vs POR, Nov 6"
+    ]
+  },
+  "p2": {
+    "team": "home",
+    "pos": "CENTER",
+    "first": "RUDY",
+    "last": "GOBERT",
+    "stat": "10.2 RPG",
+    "sub": [
+      "Team rebounding leader",
+      "8.8 PPG this season"
+    ]
+  },
+  "nugget": {
+    "hit": 20,
+    "total": 21,
+    "player": "LUKA DONCIC",
+    "head": "DONCIC: 25+ PTS",
+    "text": "25+ points in 20 of 21 games (avg 35.9)."
+  },
+  "notes": [
+    {
+      "e": "🔥",
+      "t": "FORM · MIN",
+      "h": "8-2 IN LAST 10",
+      "d": "Wolves have won 2 straight"
+    },
+    {
+      "e": "🚑",
+      "t": "INJURY · MIN",
+      "h": "EDWARDS OUT",
+      "d": "Right knee; DiVincenzo out"
+    },
+    {
+      "e": "⚠️",
+      "t": "STATUS · LAL",
+      "h": "LUKA DAY-TO-DAY",
+      "d": "Right calf, check status"
+    },
+    {
+      "e": "🏀",
+      "t": "OFFENSE · LAL",
+      "h": "117.2 PPG",
+      "d": "Lakers scoring this season"
+    }
+  ]
+}
