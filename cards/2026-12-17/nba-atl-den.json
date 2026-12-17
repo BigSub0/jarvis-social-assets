@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-17", "sport": "basketball", "seed": 1218,
+  "live": "THURSDAY NIGHT HOOPS", "hook": ["MURRAY", "MILE HIGH"],
+  "time": "9:00 PM ET", "network": "TBA", "venue": "BALL ARENA", "venuePhoto": "", "photoCredit": "",
+  "away": {"name": "Hawks", "city": "Atlanta", "abbr": "ATL", "rec": "15-10", "color": "#E03A3E", "color2": "#C1D32F"},
+  "home": {"name": "Nuggets", "city": "Denver", "abbr": "DEN", "rec": "14-10", "color": "#0E2240", "color2": "#FEC524"},
+  "p1": {"team": "away", "pos": "GUARD", "first": "NICKEIL", "last": "ALEXANDER-WALKER", "stat": "20.3 PPG", "sub": ["Hawks' top scorer", "90.8% at the line"]},
+  "p2": {"team": "home", "pos": "GUARD", "first": "JAMAL", "last": "MURRAY", "stat": "25.6 PPG", "sub": ["44.4% from three", "45 pts at Chicago"]},
+  "nugget": {"hit": 20, "total": 23, "player": "JAMAL MURRAY", "head": "MURRAY: 15+ PTS", "text": "15+ points in 20 of 23 games (avg 25.6)."},
+  "notes": [
+    {"e": "🔥", "t": "FORM · DEN", "h": "WON 3 OF 4", "d": "120-111 win at Portland"},
+    {"e": "⭐", "t": "JOKIC · DEN", "h": "30 AT PORTLAND", "d": "Plus 5 reb and 6 ast"},
+    {"e": "🚑", "t": "INJURY · ATL", "h": "J. JOHNSON OUT", "d": "Ankle, out 10 to 14 days"},
+    {"e": "📉", "t": "SKID · ATL", "h": "LOST 4 OF 6", "d": "124-106 loss at Phoenix"}
+  ]
+}

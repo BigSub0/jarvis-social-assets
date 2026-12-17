@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-17", "sport": "football", "seed": 1217,
+  "live": "THURSDAY NIGHT FOOTBALL", "hook": ["NINERS", "ROLLING"],
+  "time": "8:15 PM ET", "network": "PRIME VIDEO", "venue": "SOFI STADIUM", "venuePhoto": "", "photoCredit": "",
+  "away": {"name": "49ers", "city": "San Francisco", "abbr": "SF", "rec": "12-1", "color": "#AA0000", "color2": "#B3995D"},
+  "home": {"name": "Chargers", "city": "Los Angeles", "abbr": "LAC", "rec": "2-11", "color": "#0080C6", "color2": "#FFC20E"},
+  "p1": {"team": "away", "pos": "QUARTERBACK", "first": "BROCK", "last": "PURDY", "stat": "29 TD", "sub": ["3,149 yds · 5 INT", "120.3 passer rating"]},
+  "p2": {"team": "home", "pos": "QUARTERBACK", "first": "JUSTIN", "last": "HERBERT", "stat": "2,312 YDS", "sub": ["11 TD this season", "12+ comp every game"]},
+  "nugget": {"hit": 12, "total": 12, "player": "JUSTIN HERBERT", "head": "HERBERT: 12+ COMP", "text": "12+ completions in 12 of 12 games (avg 17.17)."},
+  "notes": [
+    {"e": "🔥", "t": "STREAK · SF", "h": "6 STRAIGHT W", "d": "30.5 points per game"},
+    {"e": "⭐", "t": "KITTLE · SF", "h": "10 TD CATCHES", "d": "724 receiving yards"},
+    {"e": "🏈", "t": "CMC · SF", "h": "11 RUSH TD", "d": "787 rushing yards"},
+    {"e": "⚡", "t": "LAST WEEK · LAC", "h": "WON 41-18", "d": "Rolled the Raiders in Vegas"}
+  ]
+}
