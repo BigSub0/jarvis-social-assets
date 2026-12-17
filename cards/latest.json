@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-16",
-  "updated": "2026-12-16T04:44:29-05:00",
+  "date": "2026-12-17",
+  "updated": "2026-12-17T04:43:40-05:00",
   "cards": [
-    {"slot": "pm", "post_time_et": "2026-12-16T19:00:00-05:00", "league": "NBA", "game": "Lakers at Timberwolves", "away": "LAL", "home": "MIN", "start_et": "2026-12-16T21:30:00-05:00", "look": "retro", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-16/nba-lal-min.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-16/nba-lal-min.mp4", "nugget": "Luka Doncic: 25+ points in 20 of 21 games (avg 35.9)"},
-    {"slot": "am", "post_time_et": "2026-12-16T07:00:00-05:00", "league": "NFL", "game": "49ers at Chargers", "away": "SF", "home": "LAC", "start_et": "2026-12-17T20:15:00-05:00", "look": "bold", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-16/nfl-sf-lac.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-16/nfl-sf-lac.mp4", "nugget": "Justin Herbert: 12+ completions in 12 of 12 games (avg 17.17)"}
+    {"slot": "pm", "post_time_et": "2026-12-17T19:00:00-05:00", "league": "NBA", "game": "Hawks at Nuggets", "away": "ATL", "home": "DEN", "start_et": "2026-12-17T21:00:00-05:00", "look": "hud", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-17/nba-atl-den.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-17/nba-atl-den.mp4", "nugget": "Jamal Murray: 15+ points in 20 of 23 games (avg 25.6)"},
+    {"slot": "am", "post_time_et": "2026-12-17T07:00:00-05:00", "league": "NFL", "game": "49ers at Chargers", "away": "SF", "home": "LAC", "start_et": "2026-12-17T20:15:00-05:00", "look": "stadium", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-17/nfl-sf-lac.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-17/nfl-sf-lac.mp4", "nugget": "Justin Herbert: 12+ completions in 12 of 12 games (avg 17.17)"}
   ]
 }
