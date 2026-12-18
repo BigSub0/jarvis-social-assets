@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-18", "sport": "football", "seed": 1218,
+  "live": "SATURDAY NIGHT FOOTBALL", "hook": ["11-2 VS", "11-2"],
+  "time": "SAT 8:20 PM ET", "network": "CBS", "venue": "HIGHMARK STADIUM", "venuePhoto": "", "photoCredit": "",
+  "away": {"name": "Bears", "city": "Chicago", "abbr": "CHI", "rec": "11-2", "color": "#0B162A", "color2": "#C83803"},
+  "home": {"name": "Bills", "city": "Buffalo", "abbr": "BUF", "rec": "11-2", "color": "#00338D", "color2": "#C60C30"},
+  "p1": {"team": "away", "pos": "QUARTERBACK", "first": "CALEB", "last": "WILLIAMS", "stat": "2 TD", "sub": ["222 yds in Miami win", "Bears won 8 straight"]},
+  "p2": {"team": "home", "pos": "QUARTERBACK", "first": "JOSH", "last": "ALLEN", "stat": "4 TD", "sub": ["256 yds at Green Bay", "Game-winning TD run"]},
+  "nugget": {"hit": 13, "total": 13, "player": "JAMES COOK", "head": "COOK: 60+ SCRIM YDS", "text": "60+ rush + rec yards in 13 of 13 games (avg 113.69)."},
+  "notes": [
+    {"e": "🔥", "t": "STREAK · CHI", "h": "8 STRAIGHT W", "d": "Beat Miami 29-23 last week"},
+    {"e": "⚡", "t": "COMEBACK · BUF", "h": "40-37 AT GB", "d": "Allen 1-yd TD, 21 sec left"},
+    {"e": "🏆", "t": "CLINCH · BUF", "h": "AFC EAST AT STAKE", "d": "Win or tie clinches the East"},
+    {"e": "🚑", "t": "INJURY · CHI", "h": "BUSH OUT", "d": "LB lost for season (knee)"}
+  ]
+}

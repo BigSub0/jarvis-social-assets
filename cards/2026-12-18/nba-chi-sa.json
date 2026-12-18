@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-18", "sport": "basketball", "seed": 1219,
+  "live": "FRIDAY NIGHT HOOPS", "hook": ["WEMBY", "WATCH"],
+  "time": "8:00 PM ET", "network": "TBA", "venue": "FROST BANK CENTER", "venuePhoto": "assets/venues/frost-bank-center.jpg", "photoCredit": "Photo: Katie Haugland · CC BY 2.0 · Wikimedia Commons (cropped, edited)",
+  "away": {"name": "Bulls", "city": "Chicago", "abbr": "CHI", "rec": "11-15", "color": "#CE1141", "color2": "#000000"},
+  "home": {"name": "Spurs", "city": "San Antonio", "abbr": "SA", "rec": "23-5", "color": "#000000", "color2": "#C4CED4"},
+  "p1": {"team": "away", "pos": "GUARD", "first": "BUDDY", "last": "HIELD", "stat": "3.3 3PM", "sub": ["Made threes, last 10", "Bulls 7-3 in last 10"]},
+  "p2": {"team": "home", "pos": "CENTER", "first": "VICTOR", "last": "WEMBANYAMA", "stat": "32.2 PPG", "sub": ["12.5 RPG · 3.7 BPG", "26 pts, 16 reb at Toronto"]},
+  "nugget": {"hit": 10, "total": 10, "player": "VICTOR WEMBANYAMA", "head": "WEMBY: 25+ PTS", "text": "25+ points in each of his last 10 games."},
+  "notes": [
+    {"e": "🔥", "t": "STREAK · SA", "h": "6 STRAIGHT W", "d": "Won 106-93 at Toronto"},
+    {"e": "⭐", "t": "LAST MEETING · SA", "h": "124-119 SA", "d": "Wemby 32 at CHI, Nov 12"},
+    {"e": "📈", "t": "FORM · CHI", "h": "7-3 LAST 10", "d": "112.7 points per game"},
+    {"e": "🚑", "t": "INJURY · SA", "h": "FOX OUT", "d": "Hamstring injury"}
+  ]
+}
