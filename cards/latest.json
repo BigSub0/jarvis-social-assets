@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-17",
-  "updated": "2026-12-17T04:43:40-05:00",
+  "date": "2026-12-18",
+  "updated": "2026-12-18T04:42:57-05:00",
   "cards": [
-    {"slot": "pm", "post_time_et": "2026-12-17T19:00:00-05:00", "league": "NBA", "game": "Hawks at Nuggets", "away": "ATL", "home": "DEN", "start_et": "2026-12-17T21:00:00-05:00", "look": "hud", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-17/nba-atl-den.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-17/nba-atl-den.mp4", "nugget": "Jamal Murray: 15+ points in 20 of 23 games (avg 25.6)"},
-    {"slot": "am", "post_time_et": "2026-12-17T07:00:00-05:00", "league": "NFL", "game": "49ers at Chargers", "away": "SF", "home": "LAC", "start_et": "2026-12-17T20:15:00-05:00", "look": "stadium", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-17/nfl-sf-lac.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-17/nfl-sf-lac.mp4", "nugget": "Justin Herbert: 12+ completions in 12 of 12 games (avg 17.17)"}
+    {"slot": "pm", "post_time_et": "2026-12-18T19:00:00-05:00", "league": "NBA", "game": "Bulls at Spurs", "away": "CHI", "home": "SA", "start_et": "2026-12-18T20:00:00-05:00", "look": "mixtape", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-18/nba-chi-sa.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-18/nba-chi-sa.mp4", "nugget": "Victor Wembanyama: 25+ points in 10 of his last 10 games"},
+    {"slot": "am", "post_time_et": "2026-12-18T07:00:00-05:00", "league": "NFL", "game": "Bears at Bills", "away": "CHI", "home": "BUF", "start_et": "2026-12-19T20:20:00-05:00", "look": "magazine", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-18/nfl-chi-buf.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-18/nfl-chi-buf.mp4", "nugget": "James Cook: 60+ rush + rec yards in 13 of 13 games (avg 113.69)"}
   ]
 }
