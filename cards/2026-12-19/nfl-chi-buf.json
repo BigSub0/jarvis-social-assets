@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-19", "sport": "football", "seed": 1912,
+  "live": "SATURDAY NIGHT FOOTBALL", "hook": ["11-2 VS", "11-2"],
+  "time": "8:20 PM ET", "network": "CBS", "venue": "HIGHMARK STADIUM", "venuePhoto": "", "photoCredit": "",
+  "away": {"name": "Bears", "city": "Chicago", "abbr": "CHI", "rec": "11-2", "color": "#0B162A", "color2": "#C83803"},
+  "home": {"name": "Bills", "city": "Buffalo", "abbr": "BUF", "rec": "11-2", "color": "#00338D", "color2": "#C60C30"},
+  "p1": {"team": "away", "pos": "QUARTERBACK", "first": "CALEB", "last": "WILLIAMS", "stat": "252.8 YPG", "sub": ["Career-high pass yds/g", "2+ TD, 5 straight games"]},
+  "p2": {"team": "home", "pos": "QUARTERBACK", "first": "JOSH", "last": "ALLEN", "stat": "4 TD", "sub": ["28 of 34, 256 yds at GB", "Game-winning TD run"]},
+  "nugget": {"hit": 13, "total": 13, "player": "JAMES COOK", "head": "COOK: 60+ SCRIM YDS", "text": "60+ rush + rec yards in 13 of 13 games (avg 113.69)."},
+  "notes": [
+    {"e": "🔥", "t": "STREAK · CHI", "h": "8 STRAIGHT W", "d": "NFL's longest active streak"},
+    {"e": "💪", "t": "GROUND · BUF", "h": "25 RUSH TD", "d": "Allen + Cook, most in NFL"},
+    {"e": "🧹", "t": "SWEEP · BUF", "h": "NFC NORTH SWEEP", "d": "Beat DET, MIN, GB already"},
+    {"e": "🚑", "t": "INJURY · CHI", "h": "LOVELAND OUT", "d": "TE among 4 ruled out"}
+  ]
+}

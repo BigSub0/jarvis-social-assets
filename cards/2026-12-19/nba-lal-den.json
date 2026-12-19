@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-19", "sport": "basketball", "seed": 1913,
+  "live": "SATURDAY NIGHT HOOPS", "hook": ["LUKA VS", "JOKER"],
+  "time": "9:00 PM ET", "network": "TBA", "venue": "BALL ARENA", "venuePhoto": "", "photoCredit": "",
+  "away": {"name": "Lakers", "city": "Los Angeles", "abbr": "LAL", "rec": "21-6", "color": "#552583", "color2": "#FDB927"},
+  "home": {"name": "Nuggets", "city": "Denver", "abbr": "DEN", "rec": "14-11", "color": "#0E2240", "color2": "#FEC524"},
+  "p1": {"team": "away", "pos": "GUARD", "first": "LUKA", "last": "DONCIC", "stat": "42 PTS", "sub": ["W 121-118 at MIN, 12/16", "45-12-11 at NO, 12/2"]},
+  "p2": {"team": "home", "pos": "CENTER", "first": "NIKOLA", "last": "JOKIC", "stat": "24.3 PPG", "sub": ["10.4 RPG · 8.8 APG", "29-11-9 vs ATL, 12/17"]},
+  "nugget": {"hit": 24, "total": 25, "player": "NIKOLA JOKIC", "head": "JOKIC: 17+ PTS", "text": "17+ points in 24 of 25 games this season (avg 24.3)."},
+  "notes": [
+    {"e": "🔥", "t": "STREAK · LAL", "h": "3 STRAIGHT W", "d": "Won 131-116 at MIN"},
+    {"e": "⭐", "t": "TRIPLE-DUB · LAL", "h": "LUKA 45-12-11", "d": "At New Orleans, Dec 2"},
+    {"e": "🃏", "t": "MONSTER · DEN", "h": "JOKIC 37-18-11", "d": "OT win at Chicago, Nov 22"},
+    {"e": "📈", "t": "ASSISTS · DEN", "h": "8.8 APG", "d": "Jokic 3rd in the NBA"}
+  ]
+}
