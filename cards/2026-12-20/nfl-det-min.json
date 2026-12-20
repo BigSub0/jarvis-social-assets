@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-20", "sport": "football", "seed": 1220,
+  "live": "NBC SUNDAY NIGHT FOOTBALL", "hook": ["NORTH", "SHOWDOWN"],
+  "time": "8:20 PM ET", "network": "NBC", "venue": "U.S. BANK STADIUM", "venuePhoto": "", "photoCredit": "",
+  "away": {"name": "Lions", "city": "Detroit", "abbr": "DET", "rec": "10-3", "color": "#0076B6", "color2": "#B0B7BC"},
+  "home": {"name": "Vikings", "city": "Minnesota", "abbr": "MIN", "rec": "10-3", "color": "#4F2683", "color2": "#FFC62F"},
+  "p1": {"team": "away", "pos": "RUNNING BACK", "first": "JAHMYR", "last": "GIBBS", "stat": "1,337 YDS", "sub": ["17 rush TD, NFL best", "Back from ankle injury"]},
+  "p2": {"team": "home", "pos": "WIDE RECEIVER", "first": "JUSTIN", "last": "JEFFERSON", "stat": "929 YDS", "sub": ["30+ yds in every game", "7 rec, 83 yds vs NE"]},
+  "nugget": {"hit": 12, "total": 12, "player": "JUSTIN JEFFERSON", "head": "JEFFERSON: 30+ REC YDS", "text": "30+ receiving yards in 12 of 12 games (avg 77.4)."},
+  "notes": [
+    {"e": "🏈", "t": "RACE · NFC NORTH", "h": "10-3 VS 10-3", "d": "Bears 11-2 lead the division"},
+    {"e": "🔥", "t": "STREAK · MIN", "h": "3 STRAIGHT W", "d": "Vikings 5-1 at home"},
+    {"e": "⭐", "t": "HISTORY · DET", "h": "ST. BROWN 90+", "d": "90+ catches in all 6 seasons"},
+    {"e": "🧱", "t": "DEFENSE · MIN", "h": "47 SACKS", "d": "Most in the NFL"}
+  ]
+}

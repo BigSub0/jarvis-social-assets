@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-20", "sport": "basketball", "seed": 2012,
+  "live": "SUNDAY NIGHT HOOPS", "hook": ["SPLASH", "WATCH"],
+  "time": "8:00 PM ET", "network": "NBA LEAGUE PASS", "venue": "FISERV FORUM", "venuePhoto": "", "photoCredit": "",
+  "away": {"name": "Warriors", "city": "Golden State", "abbr": "GSW", "rec": "14-13", "color": "#1D428A", "color2": "#FFC72C"},
+  "home": {"name": "Bucks", "city": "Milwaukee", "abbr": "MIL", "rec": "5-24", "color": "#00471B", "color2": "#EEE1C6"},
+  "p1": {"team": "away", "pos": "POINT GUARD", "first": "STEPHEN", "last": "CURRY", "stat": "28.7 PPG", "sub": ["48.0% from three", "47 pts at NOP, Dec 7"]},
+  "p2": {"team": "home", "pos": "SHOOTING GUARD", "first": "TYLER", "last": "HERRO", "stat": "20.9 PPG", "sub": ["Bucks scoring leader", "4.6 APG, team best"]},
+  "nugget": {"hit": 13, "total": 15, "player": "STEPHEN CURRY", "head": "CURRY: 20+ POINTS", "text": "20+ points in 13 of 15 games (avg 28.7)."},
+  "notes": [
+    {"e": "📉", "t": "SKID · MIL", "h": "6 STRAIGHT L", "d": "Last win Dec 2 vs New York"},
+    {"e": "🛣️", "t": "ROAD · GSW", "h": "3-GAME SKID", "d": "Lost at MEM, IND, TOR"},
+    {"e": "🚑", "t": "INJURY · GSW", "h": "BUTLER OUT", "d": "Torn right ACL"},
+    {"e": "🚑", "t": "INJURY · MIL", "h": "HERRO GTD", "d": "Right foot soreness"}
+  ]
+}
