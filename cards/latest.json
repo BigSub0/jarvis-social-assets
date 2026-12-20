@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-19",
-  "updated": "2026-12-19T04:42:41-05:00",
+  "date": "2026-12-20",
+  "updated": "2026-12-20T04:44:08-05:00",
   "cards": [
-    {"slot": "pm", "post_time_et": "2026-12-19T19:00:00-05:00", "league": "NBA", "game": "Lakers at Nuggets", "away": "LAL", "home": "DEN", "start_et": "2026-12-19T21:00:00-05:00", "look": "neon", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-19/nba-lal-den.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-19/nba-lal-den.mp4", "nugget": "Nikola Jokic: 17+ points in 24 of 25 games this season (avg 24.3)"},
-    {"slot": "am", "post_time_et": "2026-12-19T07:00:00-05:00", "league": "NFL", "game": "Bears at Bills", "away": "CHI", "home": "BUF", "start_et": "2026-12-19T20:20:00-05:00", "look": "broadcast", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-19/nfl-chi-buf.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-19/nfl-chi-buf.mp4", "nugget": "James Cook: 60+ rush + rec yards in 13 of 13 games (avg 113.69)"}
+    {"slot": "pm", "post_time_et": "2026-12-20T19:00:00-05:00", "league": "NBA", "game": "Warriors at Bucks", "away": "GSW", "home": "MIL", "start_et": "2026-12-20T20:00:00-05:00", "look": "retro", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-20/nba-gsw-mil.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-20/nba-gsw-mil.mp4", "nugget": "Stephen Curry: 20+ points in 13 of 15 games this season (avg 28.7)"},
+    {"slot": "am", "post_time_et": "2026-12-20T07:00:00-05:00", "league": "NFL", "game": "Lions at Vikings", "away": "DET", "home": "MIN", "start_et": "2026-12-20T20:20:00-05:00", "look": "bold", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-20/nfl-det-min.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-20/nfl-det-min.mp4", "nugget": "Justin Jefferson: 30+ receiving yards in 12 of 12 games (avg 77.42)"}
   ]
 }
