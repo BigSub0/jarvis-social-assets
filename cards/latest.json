@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-20",
-  "updated": "2026-12-20T04:44:08-05:00",
+  "date": "2026-12-21",
+  "updated": "2026-12-21T04:44:38-05:00",
   "cards": [
-    {"slot": "pm", "post_time_et": "2026-12-20T19:00:00-05:00", "league": "NBA", "game": "Warriors at Bucks", "away": "GSW", "home": "MIL", "start_et": "2026-12-20T20:00:00-05:00", "look": "retro", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-20/nba-gsw-mil.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-20/nba-gsw-mil.mp4", "nugget": "Stephen Curry: 20+ points in 13 of 15 games this season (avg 28.7)"},
-    {"slot": "am", "post_time_et": "2026-12-20T07:00:00-05:00", "league": "NFL", "game": "Lions at Vikings", "away": "DET", "home": "MIN", "start_et": "2026-12-20T20:20:00-05:00", "look": "bold", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-20/nfl-det-min.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-20/nfl-det-min.mp4", "nugget": "Justin Jefferson: 30+ receiving yards in 12 of 12 games (avg 77.42)"}
+    {"slot": "pm", "post_time_et": "2026-12-21T19:00:00-05:00", "league": "NBA", "game": "Nuggets at Clippers", "away": "DEN", "home": "LAC", "start_et": "2026-12-21T22:30:00-05:00", "look": "hud", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-21/nba-den-lac.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-21/nba-den-lac.mp4", "nugget": "Nikola Jokic: 15+ points in 25 of 26 games this season (avg 24.0)"},
+    {"slot": "am", "post_time_et": "2026-12-21T07:00:00-05:00", "league": "NFL", "game": "Patriots at Chiefs", "away": "NE", "home": "KC", "start_et": "2026-12-21T20:15:00-05:00", "look": "stadium", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-21/nfl-ne-kc.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-21/nfl-ne-kc.mp4", "nugget": "Kenneth Walker III: 50+ rushing + receiving yards in 10 of 10 games (avg 121.9)"}
   ]
 }
