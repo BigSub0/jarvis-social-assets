@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-21", "sport": "basketball", "seed": 2112,
+  "live": "MONDAY NIGHT HOOPS", "hook": ["JOKER", "IN LA"],
+  "time": "10:30 PM ET", "network": "NBA LEAGUE PASS", "venue": "INTUIT DOME", "venuePhoto": "", "photoCredit": "",
+  "away": {"name": "Nuggets", "city": "Denver", "abbr": "DEN", "rec": "14-12", "color": "#0E2240", "color2": "#FEC524"},
+  "home": {"name": "Clippers", "city": "LA", "abbr": "LAC", "rec": "5-21", "color": "#C8102E", "color2": "#1D428A"},
+  "p1": {"team": "away", "pos": "CENTER", "first": "NIKOLA", "last": "JOKIC", "stat": "24.0 PPG", "sub": ["10.2 RPG · 8.7 APG", "30 pts vs SAC, Dec 6"]},
+  "p2": {"team": "home", "pos": "GUARD", "first": "DARIUS", "last": "GARLAND", "stat": "19.6 PPG", "sub": ["6.7 APG, team best", "47.3 FG%"]},
+  "nugget": {"hit": 25, "total": 26, "player": "NIKOLA JOKIC", "head": "JOKIC: 15+ POINTS", "text": "15+ points in 25 of 26 games this season (avg 24.0)."},
+  "notes": [
+    {"e": "📉", "t": "SKID · LAC", "h": "6 STRAIGHT L", "d": "Clippers 1-9 in last 10"},
+    {"e": "🧱", "t": "DOUBLE-DUB · DEN", "h": "19 OF 26", "d": "Jokic double-doubles this season"},
+    {"e": "🚑", "t": "INJURY · LAC", "h": "BEAL OUT", "d": "Right knee; Ingram day-to-day"},
+    {"e": "✈️", "t": "ROAD · DEN", "h": "8-6 AWAY", "d": "Nuggets have lost 2 straight"}
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-21", "sport": "football", "seed": 1221,
+  "live": "MONDAY NIGHT FOOTBALL", "hook": ["PERFECT", "AT HOME"],
+  "time": "8:15 PM ET", "network": "ESPN · ABC", "venue": "ARROWHEAD STADIUM", "venuePhoto": "", "photoCredit": "",
+  "away": {"name": "Patriots", "city": "New England", "abbr": "NE", "rec": "7-6", "color": "#002244", "color2": "#C60C30"},
+  "home": {"name": "Chiefs", "city": "Kansas City", "abbr": "KC", "rec": "9-4", "color": "#E31837", "color2": "#FFB81C"},
+  "p1": {"team": "away", "pos": "RUNNING BACK", "first": "RHAMONDRE", "last": "STEVENSON", "stat": "638 YDS", "sub": ["Rushing, 13 games", "5 rushing TD"]},
+  "p2": {"team": "home", "pos": "QUARTERBACK", "first": "PATRICK", "last": "MAHOMES", "stat": "3,441 YDS", "sub": ["Passing, 13 games", "No final injury tag"]},
+  "nugget": {"hit": 10, "total": 10, "player": "KENNETH WALKER III", "head": "WALKER: 50+ SCRIM YDS", "text": "50+ rushing + receiving yards in 10 of 10 games (avg 121.9)."},
+  "notes": [
+    {"e": "🏟️", "t": "HOME · KC", "h": "5-0 AT HOME", "d": "Unbeaten at Arrowhead in 2026"},
+    {"e": "🚑", "t": "INJURY · NE", "h": "MAYE OUT", "d": "Fibula; DeVito expected to start"},
+    {"e": "🎯", "t": "WEAPON · KC", "h": "KELCE 771", "d": "771 receiving yards in 13 games"},
+    {"e": "📉", "t": "FORM · KC", "h": "LOST AT CIN", "d": "Fell 30-20 at Cincinnati Dec 13"}
+  ]
+}
