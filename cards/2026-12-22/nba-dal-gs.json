@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-22", "sport": "basketball", "seed": 2226,
+  "live": "TUESDAY NIGHT HOOPS", "hook": ["FLAGG", "ON FIRE"],
+  "time": "10:30 PM ET", "network": "NBC · PEACOCK", "venue": "CHASE CENTER", "venuePhoto": "", "photoCredit": "",
+  "away": {"name": "Mavericks", "city": "Dallas", "abbr": "DAL", "rec": "16-11", "color": "#00538C", "color2": "#B8C4CA"},
+  "home": {"name": "Warriors", "city": "Golden State", "abbr": "GS", "rec": "15-13", "color": "#1D428A", "color2": "#FFC72C"},
+  "p1": {"team": "away", "pos": "FORWARD", "first": "COOPER", "last": "FLAGG", "stat": "26.6 PPG", "sub": ["6.8 RPG · 7.7 APG", "48 pts vs CHI, Dec 19"]},
+  "p2": {"team": "home", "pos": "GUARD", "first": "STEPHEN", "last": "CURRY", "stat": "28.9 PPG", "sub": ["Team-high scorer", "Questionable: elbow"]},
+  "nugget": {"hit": 24, "total": 26, "player": "COOPER FLAGG", "head": "FLAGG: 15+ POINTS", "text": "15+ points in 24 of 26 games this season (avg 26.6)."},
+  "notes": [
+    {"e": "🔥", "t": "HEATER · DAL", "h": "48 ON CHI", "d": "128-107 win Saturday"},
+    {"e": "🚑", "t": "INJURY · DAL", "h": "KYRIE OUT", "d": "Lively, P.J. Washington out"},
+    {"e": "🚑", "t": "INJURY · GS", "h": "BUTLER OUT", "d": "Porzingis, Moody also out"},
+    {"e": "🔁", "t": "REMATCH · DAL", "h": "WON 116-94", "d": "Beat GS in Dallas in Nov."}
+  ]
+}

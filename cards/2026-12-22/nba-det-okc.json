@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-22", "sport": "basketball", "seed": 1222,
+  "live": "TUESDAY NIGHT HOOPS", "hook": ["SHAI", "AUTOMATIC"],
+  "time": "8:00 PM ET", "network": "NBC · PEACOCK", "venue": "PAYCOM CENTER", "venuePhoto": "", "photoCredit": "",
+  "away": {"name": "Pistons", "city": "Detroit", "abbr": "DET", "rec": "16-12", "color": "#C8102E", "color2": "#1D42BA"},
+  "home": {"name": "Thunder", "city": "Oklahoma City", "abbr": "OKC", "rec": "15-13", "color": "#007AC1", "color2": "#EF3B24"},
+  "p1": {"team": "away", "pos": "GUARD", "first": "DUNCAN", "last": "ROBINSON", "stat": "15.4 PPG", "sub": ["15 pts at BOS, Dec 20", "5 of 8 from three"]},
+  "p2": {"team": "home", "pos": "GUARD", "first": "GILGEOUS-", "last": "ALEXANDER", "stat": "30.9 PPG", "sub": ["4.2 RPG · 5.2 APG", "34 pts at ATL, Dec 20"]},
+  "nugget": {"hit": 26, "total": 27, "player": "SHAI GILGEOUS-ALEXANDER", "head": "SGA: 20+ POINTS", "text": "20+ points in 26 of 27 games this season (avg 30.9)."},
+  "notes": [
+    {"e": "🚑", "t": "INJURY · DET", "h": "CADE OUT", "d": "Duren, Prince also out"},
+    {"e": "🔥", "t": "FORM · OKC", "h": "4-1 LAST 5", "d": "Won 120-110 at Atlanta Sunday"},
+    {"e": "📉", "t": "SLIDE · DET", "h": "1-4 LAST 5", "d": "Lost 118-115 at Boston"},
+    {"e": "🚑", "t": "INJURY · OKC", "h": "CHET OUT", "d": "J. Williams, Caruso also out"}
+  ]
+}
