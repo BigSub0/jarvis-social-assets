@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-22",
-  "updated": "2026-12-22T04:45:24-05:00",
+  "date": "2026-12-23",
+  "updated": "2026-12-23T04:51:34-05:00",
   "cards": [
-    {"slot": "pm", "post_time_et": "2026-12-22T19:00:00-05:00", "league": "NBA", "game": "Mavericks at Warriors", "away": "DAL", "home": "GS", "start_et": "2026-12-22T22:30:00-05:00", "look": "mixtape", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-22/nba-dal-gs.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-22/nba-dal-gs.mp4", "nugget": "Cooper Flagg: 15+ points in 24 of 26 games this season (avg 26.6)"},
-    {"slot": "am", "post_time_et": "2026-12-22T07:00:00-05:00", "league": "NBA", "game": "Pistons at Thunder", "away": "DET", "home": "OKC", "start_et": "2026-12-22T20:00:00-05:00", "look": "magazine", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-22/nba-det-okc.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-22/nba-det-okc.mp4", "nugget": "Shai Gilgeous-Alexander: 20+ points in 26 of 27 games this season (avg 30.9)"}
+    {"slot": "pm", "post_time_et": "2026-12-23T19:00:00-05:00", "league": "NBA", "game": "Spurs at Nets", "away": "SA", "home": "BKN", "start_et": "2026-12-23T19:30:00-05:00", "look": "neon", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-23/nba-sa-bkn.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-23/nba-sa-bkn.mp4", "nugget": "Victor Wembanyama: 20+ points in 25 of 28 games this season (avg 31.9)"},
+    {"slot": "am", "post_time_et": "2026-12-23T07:00:00-05:00", "league": "NBA", "game": "Nuggets at Lakers", "away": "DEN", "home": "LAL", "start_et": "2026-12-23T22:00:00-05:00", "look": "broadcast", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-23/nba-den-lal.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-23/nba-den-lal.mp4", "nugget": "Luka Doncic: 25+ points in 23 of 24 games this season (avg 36.5)"}
   ]
 }
