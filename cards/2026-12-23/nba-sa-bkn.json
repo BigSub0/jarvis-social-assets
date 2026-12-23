@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-23",
+  "sport": "basketball",
+  "seed": 1224,
+  "live": "WEDNESDAY NIGHT HOOPS",
+  "hook": [
+    "WEMBY",
+    "WALL"
+  ],
+  "time": "7:30 PM ET",
+  "network": "NBA",
+  "venue": "BARCLAYS CENTER",
+  "venuePhoto": "",
+  "photoCredit": "",
+  "away": {
+    "name": "Spurs",
+    "city": "San Antonio",
+    "abbr": "SA",
+    "rec": "25-6",
+    "color": "#000000",
+    "color2": "#C4CED4"
+  },
+  "home": {
+    "name": "Nets",
+    "city": "Brooklyn",
+    "abbr": "BKN",
+    "rec": "11-18",
+    "color": "#000000",
+    "color2": "#FFFFFF"
+  },
+  "p1": {
+    "team": "away",
+    "pos": "CENTER",
+    "first": "VICTOR",
+    "last": "WEMBANYAMA",
+    "stat": "31.9 PPG",
+    "sub": [
+      "12.5 RPG · 3.8 BPG",
+      "27 pts at NO, Dec 21"
+    ]
+  },
+  "p2": {
+    "team": "home",
+    "pos": "FORWARD",
+    "first": "JULIUS",
+    "last": "RANDLE",
+    "stat": "22.2 PPG",
+    "sub": [
+      "6.3 RPG · 4.3 APG",
+      "Played all 29 games"
+    ]
+  },
+  "nugget": {
+    "hit": 25,
+    "total": 28,
+    "player": "VICTOR WEMBANYAMA",
+    "head": "WEMBY: 20+ POINTS",
+    "text": "20+ points in 25 of 28 games this season (avg 31.9)."
+  },
+  "notes": [
+    {
+      "e": "✈️",
+      "t": "ROAD · SA",
+      "h": "13-2 AWAY",
+      "d": "Spurs 25-6 overall"
+    },
+    {
+      "e": "🔥",
+      "t": "FORM · BKN",
+      "h": "2 STRAIGHT W",
+      "d": "Nets 6-4 in last 10"
+    },
+    {
+      "e": "🧱",
+      "t": "RIM · SA",
+      "h": "3.8 BLOCKS",
+      "d": "Wemby per game this season"
+    },
+    {
+      "e": "🚑",
+      "t": "INJURY · SA",
+      "h": "FOX OUT",
+      "d": "K. Johnson also listed out"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-23",
+  "sport": "basketball",
+  "seed": 1223,
+  "live": "WEDNESDAY NIGHT HOOPS",
+  "hook": [
+    "LUKA",
+    "UNLEASHED"
+  ],
+  "time": "10:00 PM ET",
+  "network": "",
+  "venue": "CRYPTO.COM ARENA",
+  "venuePhoto": "assets/venues/crypto-com-arena.jpg",
+  "photoCredit": "Photo: Troutfarm27 · CC BY 4.0 · Wikimedia Commons (cropped, edited)",
+  "away": {
+    "name": "Nuggets",
+    "city": "Denver",
+    "abbr": "DEN",
+    "rec": "15-12",
+    "color": "#0E2240",
+    "color2": "#FEC524"
+  },
+  "home": {
+    "name": "Lakers",
+    "city": "Los Angeles",
+    "abbr": "LAL",
+    "rec": "23-6",
+    "color": "#552583",
+    "color2": "#FDB927"
+  },
+  "p1": {
+    "team": "away",
+    "pos": "CENTER",
+    "first": "NIKOLA",
+    "last": "JOKIC",
+    "stat": "23.6 PPG",
+    "sub": [
+      "10.1 RPG · 8.9 APG",
+      "12 ast at LAC, Dec 21"
+    ]
+  },
+  "p2": {
+    "team": "home",
+    "pos": "GUARD",
+    "first": "LUKA",
+    "last": "DONCIC",
+    "stat": "36.5 PPG",
+    "sub": [
+      "6.7 RPG · 7.8 APG",
+      "39 pts vs IND, Dec 21"
+    ]
+  },
+  "nugget": {
+    "hit": 23,
+    "total": 24,
+    "player": "LUKA DONCIC",
+    "head": "DONCIC: 25+ POINTS",
+    "text": "25+ points in 23 of 24 games this season (avg 36.5)."
+  },
+  "notes": [
+    {
+      "e": "🔥",
+      "t": "STREAK · LAL",
+      "h": "5 STRAIGHT W",
+      "d": "Lakers 23-6 on the season"
+    },
+    {
+      "e": "🏀",
+      "t": "LAST MEETING",
+      "h": "LAL 114-106",
+      "d": "Won at Denver, Dec 19"
+    },
+    {
+      "e": "⭐",
+      "t": "HOT · LAL",
+      "h": "REAVES 27",
+      "d": "27 pts, 8 ast in Denver win"
+    },
+    {
+      "e": "🎯",
+      "t": "PLAYMAKER · DEN",
+      "h": "JOKIC 5+ AST",
+      "d": "In 26 of 27 games this season"
+    }
+  ]
+}
