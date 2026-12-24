@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-23",
-  "updated": "2026-12-23T04:51:34-05:00",
+  "date": "2026-12-24",
+  "updated": "2026-12-24T04:42:31-05:00",
   "cards": [
-    {"slot": "pm", "post_time_et": "2026-12-23T19:00:00-05:00", "league": "NBA", "game": "Spurs at Nets", "away": "SA", "home": "BKN", "start_et": "2026-12-23T19:30:00-05:00", "look": "neon", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-23/nba-sa-bkn.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-23/nba-sa-bkn.mp4", "nugget": "Victor Wembanyama: 20+ points in 25 of 28 games this season (avg 31.9)"},
-    {"slot": "am", "post_time_et": "2026-12-23T07:00:00-05:00", "league": "NBA", "game": "Nuggets at Lakers", "away": "DEN", "home": "LAL", "start_et": "2026-12-23T22:00:00-05:00", "look": "broadcast", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-23/nba-den-lal.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-23/nba-den-lal.mp4", "nugget": "Luka Doncic: 25+ points in 23 of 24 games this season (avg 36.5)"}
+    {"slot": "pm", "post_time_et": "2026-12-24T19:00:00-05:00", "league": "NFL", "game": "Texans at Eagles", "away": "HOU", "home": "PHI", "start_et": "2026-12-24T20:15:00-05:00", "look": "retro", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-24/nfl-hou-phi-pm.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-24/nfl-hou-phi-pm.mp4", "nugget": "C.J. Stroud: 1+ passing TD in 13 of 14 games this season (avg 1.9)"},
+    {"slot": "am", "post_time_et": "2026-12-24T07:00:00-05:00", "league": "NFL", "game": "Texans at Eagles", "away": "HOU", "home": "PHI", "start_et": "2026-12-24T20:15:00-05:00", "look": "bold", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-24/nfl-hou-phi.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-24/nfl-hou-phi.mp4", "nugget": "Saquon Barkley: 1+ TD in 5 of 12 games this season (avg 0.5)"}
   ]
 }
