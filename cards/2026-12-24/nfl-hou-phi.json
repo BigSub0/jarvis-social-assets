@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-24", "sport": "football", "seed": 1224,
+  "live": "THURSDAY NIGHT FOOTBALL", "hook": ["XMAS EVE", "SHOWDOWN"],
+  "time": "8:15 PM ET", "network": "PRIME VIDEO", "venue": "LINCOLN FINANCIAL FIELD", "venuePhoto": "", "photoCredit": "",
+  "away": {"name": "Texans", "city": "Houston", "abbr": "HOU", "rec": "5-9", "color": "#03202F", "color2": "#A71930"},
+  "home": {"name": "Eagles", "city": "Philadelphia", "abbr": "PHI", "rec": "4-10", "color": "#004C54", "color2": "#A5ACAF"},
+  "p1": {"team": "away", "pos": "QUARTERBACK", "first": "C.J.", "last": "STROUD", "stat": "3,729 YDS", "sub": ["Passing, 14 games", "27 TD · 8 INT"]},
+  "p2": {"team": "home", "pos": "RUNNING BACK", "first": "SAQUON", "last": "BARKLEY", "stat": "558 YDS", "sub": ["6 rushing TD", "Neck, questionable"]},
+  "nugget": {"hit": 5, "total": 12, "player": "SAQUON BARKLEY", "head": "BARKLEY: 1+ TD", "text": "A touchdown in 5 of 12 games (avg 0.5)."},
+  "notes": [
+    {"e": "💨", "t": "DEFENSE · HOU", "h": "ANDERSON 12", "d": "Will Anderson Jr.: 12 sacks"},
+    {"e": "🚑", "t": "INJURY · PHI", "h": "HURTS ON IR", "d": "Eagles QB TBA; Milton doubtful"},
+    {"e": "📉", "t": "FORM · BOTH", "h": "BOTH L3", "d": "Each team has lost 3 straight"},
+    {"e": "🏁", "t": "RACE · HOU", "h": "2ND AFC SOUTH", "d": "5-9, 3-2 in the division"}
+  ]
+}
