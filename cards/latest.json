@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-24",
-  "updated": "2026-12-24T04:42:31-05:00",
+  "date": "2026-12-25",
+  "updated": "2026-12-25T04:50:00-05:00",
   "cards": [
-    {"slot": "pm", "post_time_et": "2026-12-24T19:00:00-05:00", "league": "NFL", "game": "Texans at Eagles", "away": "HOU", "home": "PHI", "start_et": "2026-12-24T20:15:00-05:00", "look": "retro", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-24/nfl-hou-phi-pm.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-24/nfl-hou-phi-pm.mp4", "nugget": "C.J. Stroud: 1+ passing TD in 13 of 14 games this season (avg 1.9)"},
-    {"slot": "am", "post_time_et": "2026-12-24T07:00:00-05:00", "league": "NFL", "game": "Texans at Eagles", "away": "HOU", "home": "PHI", "start_et": "2026-12-24T20:15:00-05:00", "look": "bold", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-24/nfl-hou-phi.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-24/nfl-hou-phi.mp4", "nugget": "Saquon Barkley: 1+ TD in 5 of 12 games this season (avg 0.5)"}
+    {"slot": "pm", "post_time_et": "2026-12-25T19:00:00-05:00", "league": "NBA", "game": "Thunder at Timberwolves", "away": "OKC", "home": "MIN", "start_et": "2026-12-25T20:00:00-05:00", "look": "hud", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-25/nba-okc-min.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-25/nba-okc-min.mp4", "nugget": "Shai Gilgeous-Alexander: 20+ points in 28 of 29 games this season (avg 30.5)"},
+    {"slot": "am", "post_time_et": "2026-12-25T07:00:00-05:00", "league": "NFL", "game": "Rams at Seahawks", "away": "LA", "home": "SEA", "start_et": "2026-12-25T20:15:00-05:00", "look": "stadium", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-25/nfl-la-sea.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-25/nfl-la-sea.mp4", "nugget": "Blake Corum: 1+ TD in 8 of 14 games this season (avg 0.57)"}
   ]
 }
