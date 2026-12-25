@@ -74,7 +74,8 @@ def main():
     stem = pathlib.Path(a.out).resolve() if a.out else dp.with_suffix("")
     rel = "../" * (len(stem.parent.relative_to(ROOT).parts))
     d.setdefault("time_label", TIME_LABEL.get(d["sport"], "START"))
-    d["match"] = f'{d["away"]["name"]} ({d["away"]["rec"]}) AT {d["home"]["name"]} ({d["home"]["rec"]})'.upper().replace("-", "–")
+    _r = lambda t: f' ({t["rec"]})' if t.get("rec") else ""
+    d["match"] = f'{d["away"]["name"]}{_r(d["away"])} AT {d["home"]["name"]}{_r(d["home"])}'.upper().replace("-", "–")
     for p in ("p1", "p2"):
         d[p]["t"] = d[d[p]["team"]]
     n = d["nugget"]; n["frac"] = f'{n["hit"]}/{n["total"]}'

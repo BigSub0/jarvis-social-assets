@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-25", "sport": "basketball", "seed": 2512,
+  "live": "NBA CHRISTMAS NIGHT", "hook": ["SHAI", "SHOWTIME"],
+  "time": "8:00 PM ET", "network": "ABC / ESPN", "venue": "TARGET CENTER", "venuePhoto": "", "photoCredit": "",
+  "away": {"name": "Thunder", "city": "Oklahoma City", "abbr": "OKC", "rec": "", "color": "#007AC1", "color2": "#EF3B24"},
+  "home": {"name": "Timberwolves", "city": "Minnesota", "abbr": "MIN", "rec": "", "color": "#0C2340", "color2": "#78BE20"},
+  "p1": {"team": "away", "pos": "GUARD", "first": "SHAI", "last": "GILGEOUS-ALEXANDER", "stat": "30.5 PPG", "sub": ["5.1 APG, 29 games", "11.8 drive PPG, 3rd in NBA"]},
+  "p2": {"team": "home", "pos": "GUARD", "first": "LAMELO", "last": "BALL", "stat": "29.5 PPG", "sub": ["Since ankle return", "37.6% from three"]},
+  "nugget": {"hit": 28, "total": 29, "player": "SHAI GILGEOUS-ALEXANDER", "head": "SGA: 20+ POINTS", "text": "20+ points in 28 of 29 games this season (avg 30.5)."},
+  "notes": [
+    {"e": "🎄", "t": "FIRST · MIN", "h": "HOME XMAS", "d": "Wolves' 1st Christmas home game"},
+    {"e": "🔥", "t": "PACE · OKC", "h": "5TH STRAIGHT 30?", "d": "On pace for 5th 30+ PPG year"},
+    {"e": "🚑", "t": "INJURY · MIN", "h": "EDWARDS OUT", "d": "Knee, out since Oct. 26"},
+    {"e": "🚑", "t": "INJURY · OKC", "h": "CHET, JDUB OUT", "d": "Holmgren, J. Williams sidelined"}
+  ]
+}

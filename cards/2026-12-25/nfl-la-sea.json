@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-25", "sport": "football", "seed": 1225,
+  "live": "CHRISTMAS NIGHT FOOTBALL", "hook": ["XMAS", "REMATCH"],
+  "time": "8:15 PM ET", "network": "FOX", "venue": "LUMEN FIELD", "venuePhoto": "assets/venues/lumen-field.jpg", "photoCredit": "Photo: Seaman Sarah Wilson, U.S. Coast Guard · Public domain · Wikimedia Commons (cropped, edited)",
+  "away": {"name": "Rams", "city": "Los Angeles", "abbr": "LA", "rec": "8-6", "color": "#003594", "color2": "#FFA300"},
+  "home": {"name": "Seahawks", "city": "Seattle", "abbr": "SEA", "rec": "9-5", "color": "#002244", "color2": "#69BE28"},
+  "p1": {"team": "away", "pos": "QUARTERBACK", "first": "MATTHEW", "last": "STAFFORD", "stat": "3,305 YDS", "sub": ["Passing this season", "22 TD · 13 INT"]},
+  "p2": {"team": "home", "pos": "WIDE RECEIVER", "first": "JAXON", "last": "SMITH-NJIGBA", "stat": "1,613 YDS", "sub": ["100 catches", "15 receiving TD"]},
+  "nugget": {"hit": 8, "total": 14, "player": "BLAKE CORUM", "head": "CORUM: 1+ TD", "text": "A touchdown in 8 of 14 games this season (avg 0.57)."},
+  "notes": [
+    {"e": "🔁", "t": "REMATCH", "h": "NFC TITLE REDO", "d": "SEA won 31-27 in last meeting"},
+    {"e": "🏁", "t": "RACE · SEA", "h": "FATE IN HAND", "d": "SEA controls its playoff path"},
+    {"e": "🚑", "t": "INJURY · SEA", "h": "CHARBONNET?", "d": "In concussion protocol"},
+    {"e": "🚑", "t": "INJURY · LA", "h": "NACUA OUT", "d": "Out for the season"}
+  ]
+}
