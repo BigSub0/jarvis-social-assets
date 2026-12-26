@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-25",
-  "updated": "2026-12-25T04:50:00-05:00",
+  "date": "2026-12-26",
+  "updated": "2026-12-26T04:44:00-05:00",
   "cards": [
-    {"slot": "pm", "post_time_et": "2026-12-25T19:00:00-05:00", "league": "NBA", "game": "Thunder at Timberwolves", "away": "OKC", "home": "MIN", "start_et": "2026-12-25T20:00:00-05:00", "look": "hud", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-25/nba-okc-min.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-25/nba-okc-min.mp4", "nugget": "Shai Gilgeous-Alexander: 20+ points in 28 of 29 games this season (avg 30.5)"},
-    {"slot": "am", "post_time_et": "2026-12-25T07:00:00-05:00", "league": "NFL", "game": "Rams at Seahawks", "away": "LA", "home": "SEA", "start_et": "2026-12-25T20:15:00-05:00", "look": "stadium", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-25/nfl-la-sea.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-25/nfl-la-sea.mp4", "nugget": "Blake Corum: 1+ TD in 8 of 14 games this season (avg 0.57)"}
+    {"slot": "pm", "post_time_et": "2026-12-26T19:00:00-05:00", "league": "NBA", "game": "Suns at Mavericks", "away": "PHX", "home": "DAL", "start_et": "2026-12-26T20:00:00-05:00", "look": "mixtape", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-26/nba-phx-dal.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-26/nba-phx-dal.mp4", "nugget": "Cooper Flagg: 20+ points in 20 of 28 games this season (avg 27.1)"},
+    {"slot": "am", "post_time_et": "2026-12-26T07:00:00-05:00", "league": "NFL", "game": "Commanders at Vikings", "away": "WAS", "home": "MIN", "start_et": "2026-12-26T20:00:00-05:00", "look": "magazine", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-26/nfl-was-min.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-26/nfl-was-min.mp4", "nugget": "Justin Jefferson: 20+ receiving yards in 13 of 13 games (avg 75.62)"}
   ]
 }
