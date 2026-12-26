@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-26", "sport": "football", "seed": 1226,
+  "live": "SATURDAY NIGHT FOOTBALL", "hook": ["CLINCH", "NIGHT"],
+  "time": "8:00 PM ET", "network": "NFL NETWORK", "venue": "U.S. BANK STADIUM", "venuePhoto": "", "photoCredit": "",
+  "away": {"name": "Commanders", "city": "Washington", "abbr": "WAS", "rec": "6-7-1", "color": "#5A1414", "color2": "#FFB612"},
+  "home": {"name": "Vikings", "city": "Minnesota", "abbr": "MIN", "rec": "10-4", "color": "#4F2683", "color2": "#FFC62F"},
+  "p1": {"team": "away", "pos": "QUARTERBACK", "first": "JAYDEN", "last": "DANIELS", "stat": "2,219 YDS", "sub": ["Passing this season", "12 passing TD"]},
+  "p2": {"team": "home", "pos": "WIDE RECEIVER", "first": "JUSTIN", "last": "JEFFERSON", "stat": "983 YDS", "sub": ["Receiving this season", "6 receiving TD"]},
+  "nugget": {"hit": 13, "total": 13, "player": "JUSTIN JEFFERSON", "head": "JEFFERSON: 20+ REC YDS", "text": "20+ receiving yards in 13 of 13 games (avg 75.62)."},
+  "notes": [
+    {"e": "🏁", "t": "RACE · MIN", "h": "WIN = IN", "d": "A win clinches a playoff spot"},
+    {"e": "🛡️", "t": "DEFENSE · MIN", "h": "NO. 1 SCORING D", "d": "16.3 points allowed per game"},
+    {"e": "🔄", "t": "TAKEAWAYS · WAS", "h": "+11 TURNOVERS", "d": "Best turnover margin in NFL"},
+    {"e": "🚑", "t": "INJURY · WAS", "h": "BURKS OUT", "d": "Omenihu, Q. Martin also out"}
+  ]
+}

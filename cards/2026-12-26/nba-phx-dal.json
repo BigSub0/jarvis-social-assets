@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-26", "sport": "basketball", "seed": 2612,
+  "live": "NBA SATURDAY NIGHT", "hook": ["FLAGG", "FIRES"],
+  "time": "8:00 PM ET", "network": "NBA TV", "venue": "AMERICAN AIRLINES CENTER", "venuePhoto": "", "photoCredit": "",
+  "away": {"name": "Suns", "city": "Phoenix", "abbr": "PHX", "rec": "15-15", "color": "#1D1160", "color2": "#E56020"},
+  "home": {"name": "Mavericks", "city": "Dallas", "abbr": "DAL", "rec": "18-11", "color": "#00538C", "color2": "#B8C4CA"},
+  "p1": {"team": "away", "pos": "GUARD", "first": "DEVIN", "last": "BOOKER", "stat": "26.5 PPG", "sub": ["29.5 PPG in December", "7 straight 20-pt games"]},
+  "p2": {"team": "home", "pos": "FORWARD", "first": "COOPER", "last": "FLAGG", "stat": "27.1 PPG", "sub": ["7.9 APG, 28 games", "39 pts, 15 ast at SAC"]},
+  "nugget": {"hit": 20, "total": 28, "player": "COOPER FLAGG", "head": "FLAGG: 20+ POINTS", "text": "20+ points in 20 of 28 games this season (avg 27.1)."},
+  "notes": [
+    {"e": "🔥", "t": "STREAK · DAL", "h": "3 STRAIGHT WINS", "d": "Mavs 6th in the West"},
+    {"e": "📈", "t": "MILESTONE · PHX", "h": "PIPPEN CHASE", "d": "Booker 26 pts from 68th all-time"},
+    {"e": "🔁", "t": "REMATCH", "h": "DAL 113-109", "d": "Rallied from 21 down, Nov 27"},
+    {"e": "🚑", "t": "INJURY · PHX", "h": "BROOKS OUT", "d": "Peat, M. Williams also out"}
+  ]
+}
