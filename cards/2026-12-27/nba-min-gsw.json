@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-27", "sport": "basketball", "seed": 2712,
+  "live": "NBA SUNDAY NIGHT", "hook": ["PODZ", "HEATING UP"],
+  "time": "8:30 PM ET", "network": "NBCS BAY AREA", "venue": "CHASE CENTER", "venuePhoto": "", "photoCredit": "",
+  "away": {"name": "Timberwolves", "city": "Minnesota", "abbr": "MIN", "rec": "21-11", "color": "#0C2340", "color2": "#78BE20"},
+  "home": {"name": "Warriors", "city": "Golden State", "abbr": "GSW", "rec": "15-16", "color": "#1D428A", "color2": "#FFC72C"},
+  "p1": {"team": "away", "pos": "FORWARD", "first": "JONATHAN", "last": "KUMINGA", "stat": "14.6 PPG", "sub": ["5.6 RPG, career highs", "Returns to Chase Center"]},
+  "p2": {"team": "home", "pos": "GUARD", "first": "BRANDIN", "last": "PODZIEMSKI", "stat": "6 x 20+", "sub": ["20-point games in Dec", "29 pts vs Dallas, 12/22"]},
+  "nugget": {"hit": 25, "total": 29, "player": "BRANDIN PODZIEMSKI", "head": "PODZ: 10+ POINTS", "text": "10+ points in 25 of 29 games this season."},
+  "notes": [
+    {"e": "📉", "t": "SKID · GSW", "h": "3 STRAIGHT LOSSES", "d": "Fell to DAL, LAC, DEN"},
+    {"e": "🚑", "t": "INJURY · MIN", "h": "EDWARDS OUT", "d": "Right knee"},
+    {"e": "🩹", "t": "INJURY · GSW", "h": "CURRY DAY-TO-DAY", "d": "Elbow; Butler out (knee)"},
+    {"e": "🔁", "t": "REMATCH", "h": "GSW WON OCT 28", "d": "Won at Minnesota"}
+  ]
+}

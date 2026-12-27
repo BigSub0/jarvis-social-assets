@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-27", "sport": "football", "seed": 1227,
+  "live": "SUNDAY NIGHT FOOTBALL", "hook": ["SOUTH", "CHAMPS"],
+  "time": "8:20 PM ET", "network": "NBC", "venue": "AT&T STADIUM", "venuePhoto": "", "photoCredit": "",
+  "away": {"name": "Jaguars", "city": "Jacksonville", "abbr": "JAX", "rec": "10-4", "color": "#006778", "color2": "#D7A22A"},
+  "home": {"name": "Cowboys", "city": "Dallas", "abbr": "DAL", "rec": "5-9", "color": "#003594", "color2": "#869397"},
+  "p1": {"team": "away", "pos": "RUNNING BACK", "first": "BHAYSHUL", "last": "TUTEN", "stat": "791 YDS", "sub": ["Rushing, 199 carries", "7 rushing TD"]},
+  "p2": {"team": "home", "pos": "WIDE RECEIVER", "first": "CEEDEE", "last": "LAMB", "stat": "1,362 YDS", "sub": ["102 catches this season", "10 receiving TD"]},
+  "nugget": {"hit": 14, "total": 14, "player": "JAVONTE WILLIAMS", "head": "WILLIAMS: 30+ SCRIM YDS", "text": "30+ rushing + receiving yards in 14 of 14 games (avg 82.93)."},
+  "notes": [
+    {"e": "🏆", "t": "TITLE · JAX", "h": "SOUTH CHAMPS", "d": "Back-to-back division titles"},
+    {"e": "🛡️", "t": "DEFENSE · JAX", "h": "16.6 PTS ALLOWED", "d": "3rd-best scoring defense"},
+    {"e": "🔥", "t": "OFFENSE · DAL", "h": "29.1 PPG", "d": "3rd-highest scoring offense"},
+    {"e": "🚑", "t": "INJURY · JAX", "h": "LAWRENCE TBA", "d": "Working back from concussion"}
+  ]
+}
