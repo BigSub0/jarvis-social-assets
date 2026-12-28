@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-28", "sport": "football", "seed": 1228,
+  "live": "MONDAY NIGHT FOOTBALL", "hook": ["GIBBS", "13 FOR 13"],
+  "time": "8:15 PM ET", "network": "ESPN", "venue": "FORD FIELD", "venuePhoto": "", "photoCredit": "",
+  "away": {"name": "Giants", "city": "New York", "abbr": "NYG", "rec": "8-5-1", "color": "#0B2265", "color2": "#A71930"},
+  "home": {"name": "Lions", "city": "Detroit", "abbr": "DET", "rec": "11-3", "color": "#0076B6", "color2": "#B0B7BC"},
+  "p1": {"team": "away", "pos": "WIDE RECEIVER", "first": "MALIK", "last": "NABERS", "stat": "1,011 YDS", "sub": ["84 catches, 4 TD", "Multiple 1,000-yd seasons"]},
+  "p2": {"team": "home", "pos": "QUARTERBACK", "first": "JARED", "last": "GOFF", "stat": "3,740 YDS", "sub": ["24 TD, 5 INT", "68.4% completions"]},
+  "nugget": {"hit": 13, "total": 13, "player": "JAHMYR GIBBS", "head": "GIBBS: 70+ SCRIM YDS", "text": "70+ rushing + receiving yards in 13 of 13 games (avg 156.23)."},
+  "notes": [
+    {"e": "🏆", "t": "TITLE CHASE · NYG", "h": "FIRST SINCE 2011", "d": "NFC East crown within reach"},
+    {"e": "💥", "t": "PASS RUSH · DET", "h": "52 SACKS", "d": "NFL-high; record is 55"},
+    {"e": "🔥", "t": "FORM · DET", "h": "9 WINS IN 10", "d": "Playoff berth clinched"},
+    {"e": "🚑", "t": "INJURY · DET", "h": "ST. BROWN TBA", "d": "Dealing with rib injury"}
+  ]
+}

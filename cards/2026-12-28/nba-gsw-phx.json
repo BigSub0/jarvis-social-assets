@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-28", "sport": "basketball", "seed": 2812,
+  "live": "NBA MONDAY NIGHT", "hook": ["BOOK", "IS COOKING"],
+  "time": "9:00 PM ET", "network": "NBA LEAGUE PASS", "venue": "MORTGAGE MATCHUP CENTER", "venuePhoto": "", "photoCredit": "",
+  "away": {"name": "Warriors", "city": "Golden State", "abbr": "GSW", "rec": "16-16", "color": "#1D428A", "color2": "#FFC72C"},
+  "home": {"name": "Suns", "city": "Phoenix", "abbr": "PHX", "rec": "15-16", "color": "#1D1160", "color2": "#E56020"},
+  "p1": {"team": "away", "pos": "FORWARD", "first": "YAXEL", "last": "LENDEBORG", "stat": "18.5 PPG", "sub": ["7.3 RPG · 4.3 APG", "Rookie season"]},
+  "p2": {"team": "home", "pos": "GUARD", "first": "DEVIN", "last": "BOOKER", "stat": "26.6 PPG", "sub": ["34.1 PPG, last 7 games", "31 pts at Dallas, 12/26"]},
+  "nugget": {"hit": 26, "total": 31, "player": "DEVIN BOOKER", "head": "BOOKER: 20+ POINTS", "text": "20+ points in 26 of 31 games this season (avg 26.6)."},
+  "notes": [
+    {"e": "🔥", "t": "HEATER · PHX", "h": "TWO 40-PT GAMES", "d": "In December: 12/17, 12/22"},
+    {"e": "📉", "t": "SKID · PHX", "h": "2 STRAIGHT LOSSES", "d": "After 5-game win streak"},
+    {"e": "🚑", "t": "INJURY · PHX", "h": "BROOKS OUT", "d": "Knee; M. Williams also out"},
+    {"e": "🩹", "t": "INJURY · GSW", "h": "BUTLER OUT", "d": "Knee; Porzingis out (illness)"}
+  ]
+}
