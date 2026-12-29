@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-28",
-  "updated": "2026-12-28T04:51:13-05:00",
+  "date": "2026-12-29",
+  "updated": "2026-12-29T04:48:10-05:00",
   "cards": [
-    {"slot": "pm", "post_time_et": "2026-12-28T19:00:00-05:00", "league": "NBA", "game": "Warriors at Suns", "away": "GSW", "home": "PHX", "start_et": "2026-12-28T21:00:00-05:00", "look": "retro", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-28/nba-gsw-phx.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-28/nba-gsw-phx.mp4", "nugget": "Devin Booker: 20+ points in 26 of 31 games this season (avg 26.6)"},
-    {"slot": "am", "post_time_et": "2026-12-28T07:00:00-05:00", "league": "NFL", "game": "Giants at Lions", "away": "NYG", "home": "DET", "start_et": "2026-12-28T20:15:00-05:00", "look": "bold", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-28/nfl-nyg-det.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-28/nfl-nyg-det.mp4", "nugget": "Jahmyr Gibbs: 70+ rushing + receiving yards in 13 of 13 games (avg 156.23)"}
+    {"slot": "pm", "post_time_et": "2026-12-29T19:00:00-05:00", "league": "NBA", "game": "Rockets at Lakers", "away": "HOU", "home": "LAL", "start_et": "2026-12-29T22:30:00-05:00", "look": "hud", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-29/nba-hou-lal.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-29/nba-hou-lal.mp4", "nugget": "Luka Doncic: 25+ points in 23 of 25 games this season (avg 36.0)"},
+    {"slot": "am", "post_time_et": "2026-12-29T07:00:00-05:00", "league": "NBA", "game": "Heat at Mavericks", "away": "MIA", "home": "DAL", "start_et": "2026-12-29T20:00:00-05:00", "look": "stadium", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-29/nba-mia-dal.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-29/nba-mia-dal.mp4", "nugget": "Cooper Flagg: 20+ points in 21 of 29 games this season (avg 27.6)"}
   ]
 }
