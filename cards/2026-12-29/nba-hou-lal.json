@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-29", "sport": "basketball", "seed": 2914,
+  "live": "NBA ON NBC · NIGHTCAP", "hook": ["LUKA'S", "36 A NIGHT"],
+  "time": "10:30 PM ET", "network": "NBC · PEACOCK", "venue": "CRYPTO.COM ARENA",
+  "venuePhoto": "assets/venues/crypto-com-arena.jpg", "photoCredit": "Photo: Troutfarm27 · CC BY 4.0 · Wikimedia Commons (cropped, edited)",
+  "away": {"name": "Rockets", "city": "Houston", "abbr": "HOU", "rec": "22-9", "color": "#CE1141", "color2": "#C4CED4"},
+  "home": {"name": "Lakers", "city": "Los Angeles", "abbr": "LAL", "rec": "24-8", "color": "#552583", "color2": "#FDB927"},
+  "p1": {"team": "away", "pos": "FORWARD", "first": "KEVIN", "last": "DURANT", "stat": "26 PTS", "sub": ["At Philadelphia, 12/23", "33 pts at Clippers, 12/10"]},
+  "p2": {"team": "home", "pos": "GUARD", "first": "LUKA", "last": "DONCIC", "stat": "36.0 PPG", "sub": ["NBA's leading scorer", "Day-to-day, right quad"]},
+  "nugget": {"hit": 23, "total": 25, "player": "LUKA DONCIC", "head": "DONCIC: 25+ POINTS", "text": "25+ points in 23 of 25 games this season (avg 36.0)."},
+  "notes": [
+    {"e": "🚑", "t": "INJURY · LAL", "h": "LUKA GTD", "d": "Right quad contusion, 12/23"},
+    {"e": "🔥", "t": "SEASON HIGH · LAL", "h": "53-POINT NIGHT", "d": "Doncic vs Portland, Nov 6"},
+    {"e": "🧱", "t": "BIG MAN · HOU", "h": "SENGUN 27 & 11", "d": "Pts & reb at PHI, Dec 23"},
+    {"e": "📺", "t": "NATIONAL TV", "h": "NBC NIGHTCAP", "d": "Late game on NBC & Peacock"}
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-29",
+  "sport": "basketball",
+  "seed": 2913,
+  "live": "NBA ON NBC · TUESDAY",
+  "hook": [
+    "COOPER",
+    "UNLEASHED"
+  ],
+  "time": "8:00 PM ET",
+  "network": "NBC · PEACOCK",
+  "venue": "AMERICAN AIRLINES CENTER",
+  "venuePhoto": "",
+  "photoCredit": "",
+  "away": {
+    "name": "Heat",
+    "city": "Miami",
+    "abbr": "MIA",
+    "rec": "20-12",
+    "color": "#98002E",
+    "color2": "#F9A01B"
+  },
+  "home": {
+    "name": "Mavericks",
+    "city": "Dallas",
+    "abbr": "DAL",
+    "rec": "19-11",
+    "color": "#00538C",
+    "color2": "#B8C4CA"
+  },
+  "p1": {
+    "team": "away",
+    "pos": "CENTER",
+    "first": "BAM",
+    "last": "ADEBAYO",
+    "stat": "26 PTS",
+    "sub": [
+      "Vs Charlotte, 12/27",
+      "Giannis added 27 & 10"
+    ]
+  },
+  "p2": {
+    "team": "home",
+    "pos": "FORWARD",
+    "first": "COOPER",
+    "last": "FLAGG",
+    "stat": "41 PTS",
+    "sub": [
+      "15 AST vs Phoenix, 12/26",
+      "13th double-double"
+    ]
+  },
+  "nugget": {
+    "hit": 21,
+    "total": 29,
+    "player": "COOPER FLAGG",
+    "head": "FLAGG: 20+ POINTS",
+    "text": "20+ points in 21 of 29 games this season (avg 27.6)."
+  },
+  "notes": [
+    {
+      "e": "🔥",
+      "t": "STREAK · DAL",
+      "h": "4 STRAIGHT WINS",
+      "d": "7 wins in last 8 games"
+    },
+    {
+      "e": "⭐",
+      "t": "SEASON HIGH · DAL",
+      "h": "FLAGG 48",
+      "d": "Vs Chicago, Dec 19"
+    },
+    {
+      "e": "📉",
+      "t": "SKID · MIA",
+      "h": "3 STRAIGHT LOSSES",
+      "d": "Fell 129-123 to Charlotte"
+    },
+    {
+      "e": "🚑",
+      "t": "INJURY · DAL",
+      "h": "KYRIE SIDELINED",
+      "d": "Missed last 5 (left knee)"
+    }
+  ]
+}
