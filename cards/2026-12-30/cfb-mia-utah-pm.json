@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-30", "sport": "football", "seed": 3012,
+  "live": "CFP QUARTERFINAL · FIESTA BOWL", "hook": ["UTES", "UNBEATEN"],
+  "time": "7:30 PM ET", "network": "TNT / TRUTV", "venue": "STATE FARM STADIUM", "venuePhoto": "", "photoCredit": "",
+  "away": {"name": "Hurricanes", "city": "Miami", "abbr": "MIA", "rec": "12-2", "color": "#F47321", "color2": "#005030"},
+  "home": {"name": "Utes", "city": "Utah", "abbr": "UTAH", "rec": "13-0", "color": "#CC0000", "color2": "#FFFFFF"},
+  "p1": {"team": "away", "pos": "WIDE RECEIVER", "first": "MALACHI", "last": "TONEY", "stat": "1,269 YDS", "sub": ["101 catches, 13 TD", "Consensus All-American"]},
+  "p2": {"team": "home", "pos": "WIDE RECEIVER", "first": "BRADEN", "last": "PEGAN", "stat": "1,096 YDS", "sub": ["64 catches, 13 TD", "244 yds in Big 12 title"]},
+  "nugget": {"hit": 10, "total": 14, "player": "DARIAN MENSAH", "head": "MENSAH: 250+ PASS YDS", "text": "250+ passing yards in 10 of 14 games this season (avg 309.3)."},
+  "notes": [
+    {"e": "🛡️", "t": "RUN D · MIA", "h": "80.3 RUSH YDS", "d": "Allowed per game, 2nd in FBS"},
+    {"e": "🎯", "t": "BALLHAWKS · UTAH", "h": "16 INTS", "d": "Fifth-most in FBS"},
+    {"e": "⭐", "t": "HEISMAN QBS", "h": "2 FINALISTS", "d": "Mensah and Dampier both"},
+    {"e": "🩹", "t": "HEALTH · UTAH", "h": "PARKER READY", "d": "802 rush yds, expected healthy"}
+  ]
+}

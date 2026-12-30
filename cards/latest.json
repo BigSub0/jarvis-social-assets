@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-29",
-  "updated": "2026-12-29T04:48:10-05:00",
+  "date": "2026-12-30",
+  "updated": "2026-12-30T04:50:43-05:00",
   "cards": [
-    {"slot": "pm", "post_time_et": "2026-12-29T19:00:00-05:00", "league": "NBA", "game": "Rockets at Lakers", "away": "HOU", "home": "LAL", "start_et": "2026-12-29T22:30:00-05:00", "look": "hud", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-29/nba-hou-lal.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-29/nba-hou-lal.mp4", "nugget": "Luka Doncic: 25+ points in 23 of 25 games this season (avg 36.0)"},
-    {"slot": "am", "post_time_et": "2026-12-29T07:00:00-05:00", "league": "NBA", "game": "Heat at Mavericks", "away": "MIA", "home": "DAL", "start_et": "2026-12-29T20:00:00-05:00", "look": "stadium", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-29/nba-mia-dal.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-29/nba-mia-dal.mp4", "nugget": "Cooper Flagg: 20+ points in 21 of 29 games this season (avg 27.6)"}
+    {"slot": "pm", "post_time_et": "2026-12-30T19:00:00-05:00", "league": "CFP", "game": "Miami at Utah", "away": "MIA", "home": "UTAH", "start_et": "2026-12-30T19:30:00-05:00", "look": "mixtape", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-30/cfb-mia-utah-pm.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-30/cfb-mia-utah-pm.mp4", "nugget": "Darian Mensah: 250+ passing yards in 10 of 14 games this season (avg 309.3)"},
+    {"slot": "am", "post_time_et": "2026-12-30T07:00:00-05:00", "league": "CFP", "game": "Miami at Utah", "away": "MIA", "home": "UTAH", "start_et": "2026-12-30T19:30:00-05:00", "look": "magazine", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-30/cfb-mia-utah.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-30/cfb-mia-utah.mp4", "nugget": "Darian Mensah: 2+ passing TDs in 11 of 14 games this season (avg 309.3 yds)"}
   ]
 }

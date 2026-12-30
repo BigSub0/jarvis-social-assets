@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-30", "sport": "football", "seed": 1230,
+  "live": "CFP QUARTERFINAL · FIESTA BOWL", "hook": ["MENSAH", "ROLLING"],
+  "time": "7:30 PM ET", "network": "TNT / TRUTV", "venue": "STATE FARM STADIUM", "venuePhoto": "", "photoCredit": "",
+  "away": {"name": "Hurricanes", "city": "Miami", "abbr": "MIA", "rec": "12-2", "color": "#F47321", "color2": "#005030"},
+  "home": {"name": "Utes", "city": "Utah", "abbr": "UTAH", "rec": "13-0", "color": "#CC0000", "color2": "#FFFFFF"},
+  "p1": {"team": "away", "pos": "QUARTERBACK", "first": "DARIAN", "last": "MENSAH", "stat": "4,330 YDS", "sub": ["38 TD, 4 INT in 2026", "76.4% completions"]},
+  "p2": {"team": "home", "pos": "QUARTERBACK", "first": "DEVON", "last": "DAMPIER", "stat": "3,329 YDS", "sub": ["33 pass TD, 9 INT", "401 yds in Big 12 title"]},
+  "nugget": {"hit": 11, "total": 14, "player": "DARIAN MENSAH", "head": "MENSAH: 2+ PASS TD", "text": "2+ passing TDs in 11 of 14 games this season (avg 309.3 yds)."},
+  "notes": [
+    {"e": "🔥", "t": "UNBEATEN · UTAH", "h": "13-0 UTES", "d": "Big 12 champs, CFP No. 2 seed"},
+    {"e": "💥", "t": "COMEBACK · UTAH", "h": "19-PT RALLY", "d": "Beat Texas Tech 34-33 for title"},
+    {"e": "🧱", "t": "2OT WIN · MIA", "h": "35-33 IN 2OT", "d": "Beat Texas Tech in CFP 1st round"},
+    {"e": "⭐", "t": "RETURN · MIA", "h": "TONEY BACK", "d": "1,269 yds despite 4 missed games"}
+  ]
+}
