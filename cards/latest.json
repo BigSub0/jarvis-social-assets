@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-30",
-  "updated": "2026-12-30T04:50:43-05:00",
+  "date": "2026-12-31",
+  "updated": "2026-12-31T04:47:46-05:00",
   "cards": [
-    {"slot": "pm", "post_time_et": "2026-12-30T19:00:00-05:00", "league": "CFP", "game": "Miami at Utah", "away": "MIA", "home": "UTAH", "start_et": "2026-12-30T19:30:00-05:00", "look": "mixtape", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-30/cfb-mia-utah-pm.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-30/cfb-mia-utah-pm.mp4", "nugget": "Darian Mensah: 250+ passing yards in 10 of 14 games this season (avg 309.3)"},
-    {"slot": "am", "post_time_et": "2026-12-30T07:00:00-05:00", "league": "CFP", "game": "Miami at Utah", "away": "MIA", "home": "UTAH", "start_et": "2026-12-30T19:30:00-05:00", "look": "magazine", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-30/cfb-mia-utah.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-30/cfb-mia-utah.mp4", "nugget": "Darian Mensah: 2+ passing TDs in 11 of 14 games this season (avg 309.3 yds)"}
+    {"slot": "pm", "post_time_et": "2026-12-31T19:00:00-05:00", "league": "NBA", "game": "Knicks at Suns", "away": "NYK", "home": "PHX", "start_et": "2026-12-31T21:00:00-05:00", "look": "neon", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-31/nba-nyk-phx.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-31/nba-nyk-phx.mp4", "nugget": "Jalen Brunson: 20+ points in 24 of 29 games through Dec 24 (avg 25.5)"},
+    {"slot": "am", "post_time_et": "2026-12-31T07:00:00-05:00", "league": "NFL", "game": "Ravens at Bengals", "away": "BAL", "home": "CIN", "start_et": "2026-12-31T20:15:00-05:00", "look": "broadcast", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-31/nfl-bal-cin.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2026-12-31/nfl-bal-cin.mp4", "nugget": "Derrick Henry: 10+ rushing attempts in 15 of 15 games this season (avg 17.3)"}
   ]
 }
