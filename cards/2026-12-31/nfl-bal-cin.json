@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-31", "sport": "football", "seed": 1231,
+  "live": "NEW YEAR'S EVE TNF · WEEK 17", "hook": ["NORTH", "AT STAKE"],
+  "time": "8:15 PM ET", "network": "PRIME VIDEO", "venue": "PAYCOR STADIUM", "venuePhoto": "", "photoCredit": "",
+  "away": {"name": "Ravens", "city": "Baltimore", "abbr": "BAL", "rec": "5-9-1", "color": "#241773", "color2": "#9E7C0C"},
+  "home": {"name": "Bengals", "city": "Cincinnati", "abbr": "CIN", "rec": "10-5", "color": "#FB4F14", "color2": "#000000"},
+  "p1": {"team": "away", "pos": "RUNNING BACK", "first": "DERRICK", "last": "HENRY", "stat": "966 YDS", "sub": ["34 yds shy of 1,000", "17.3 carries per game"]},
+  "p2": {"team": "home", "pos": "WIDE RECEIVER", "first": "JA'MARR", "last": "CHASE", "stat": "1,327 YDS", "sub": ["103 catches · 9 TD", "6.9 catches per game"]},
+  "nugget": {"hit": 15, "total": 15, "player": "DERRICK HENRY", "head": "HENRY: 10+ CARRIES", "text": "10+ rushing attempts in 15 of 15 games this season (avg 17.3)."},
+  "notes": [
+    {"e": "🏆", "t": "STAKES · CIN", "h": "WIN = NORTH", "d": "Clinches AFC North + playoffs"},
+    {"e": "🎯", "t": "QB · CIN", "h": "BURROW 36 TD", "d": "4,133 yds, 8 INT this season"},
+    {"e": "🧱", "t": "MILESTONE · BAL", "h": "TD RECORD", "d": "Henry 1 TD from tying J. Lewis"},
+    {"e": "😬", "t": "CLOSE · BAL", "h": "5 STRAIGHT", "d": "Games decided by 3 or fewer"}
+  ]
+}

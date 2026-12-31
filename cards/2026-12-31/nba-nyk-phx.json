@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-31", "sport": "basketball", "seed": 1232,
+  "live": "NEW YEAR'S EVE HOOPS", "hook": ["DESERT", "DUEL"],
+  "time": "9:00 PM ET", "network": "LOCAL TV", "venue": "MORTGAGE MATCHUP CENTER", "venuePhoto": "", "photoCredit": "",
+  "away": {"name": "Knicks", "city": "New York", "abbr": "NYK", "rec": "16-16", "color": "#006BB6", "color2": "#F58426"},
+  "home": {"name": "Suns", "city": "Phoenix", "abbr": "PHX", "rec": "16-16", "color": "#1D1160", "color2": "#E56020"},
+  "p1": {"team": "away", "pos": "GUARD", "first": "JALEN", "last": "BRUNSON", "stat": "25.5 PPG", "sub": ["6.1 APG thru Dec 24", "27 pts vs Nets, Dec 27"]},
+  "p2": {"team": "home", "pos": "GUARD", "first": "DEVIN", "last": "BOOKER", "stat": "26.5 PPG", "sub": ["5.0 APG thru Dec 24", "40 pts at MIN, Dec 22"]},
+  "nugget": {"hit": 24, "total": 29, "player": "JALEN BRUNSON", "head": "BRUNSON: 20+ PTS", "text": "20+ points in 24 of 29 games through Dec 24 (avg 25.5)."},
+  "notes": [
+    {"e": "🔥", "t": "STREAK · NYK", "h": "16 STRAIGHT", "d": "Knicks wins over Brooklyn"},
+    {"e": "⭐", "t": "BIG NIGHT · NYK", "h": "TOWNS 24-13", "d": "24 pts, 13 reb vs Nets"},
+    {"e": "🎯", "t": "SCORER · PHX", "h": "BOOKER 40", "d": "40 pts at Minnesota, Dec 22"},
+    {"e": "⚖️", "t": "EVEN · BOTH", "h": "16-16 x2", "d": "Identical records collide"}
+  ]
+}
