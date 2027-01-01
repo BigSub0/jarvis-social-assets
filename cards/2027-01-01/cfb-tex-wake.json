@@ -1,0 +1,16 @@
+{
+  "date": "2027-01-01", "sport": "football", "seed": 1011,
+  "live": "CFP QUARTERFINAL · ROSE BOWL", "hook": ["DEACS", "DEEP SHOT"],
+  "time": "8:00 PM ET", "network": "ESPN", "venue": "ROSE BOWL", "venuePhoto": "", "photoCredit": "",
+  "away": {"name": "Longhorns", "city": "Texas", "abbr": "TEX", "rec": "11-3", "color": "#BF5700", "color2": "#FFFFFF"},
+  "home": {"name": "Demon Deacons", "city": "Wake Forest", "abbr": "WAKE", "rec": "12-1", "color": "#9E7E38", "color2": "#000000"},
+  "p1": {"team": "away", "pos": "DEFENSIVE END", "first": "COLIN", "last": "SIMMONS", "stat": "10.5 SACKS", "sub": ["16.5 tackles for loss", "Nagurski Trophy winner"]},
+  "p2": {"team": "home", "pos": "QUARTERBACK", "first": "GIO", "last": "LOPEZ", "stat": "30 TOTAL TD", "sub": ["20 pass TD, 10 rush TD", "In 12 reg.-season games"]},
+  "nugget": {"hit": 10, "total": 12, "player": "CARLOS HERNANDEZ", "head": "HERNANDEZ: 80+ REC YDS", "text": "80+ receiving yards in 10 of 12 games this season (avg 112.25)."},
+  "notes": [
+    {"e": "🔥", "t": "STREAK · WAKE", "h": "10 STRAIGHT", "d": "Wake on a 10-game win streak"},
+    {"e": "⚡", "t": "OFFENSE · WAKE", "h": "NEARLY 43 PPG", "d": "Leads the nation in scoring"},
+    {"e": "🏃", "t": "R1 · TEX", "h": "44-18 WIN", "d": "Beat Boise State, 220 rush yds"},
+    {"e": "🌹", "t": "HISTORY · WAKE", "h": "FIRST CFP", "d": "First playoff trip, ACC champs"}
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "date": "2027-01-01", "sport": "football", "seed": 101,
+  "live": "MONDAY NIGHT FOOTBALL · WEEK 17", "hook": ["LAMBEAU", "IN JANUARY"],
+  "time": "MON 8:15 PM ET", "network": "ESPN / ABC", "venue": "LAMBEAU FIELD", "venuePhoto": "", "photoCredit": "",
+  "away": {"name": "Texans", "city": "Houston", "abbr": "HOU", "rec": "6-9", "color": "#03202F", "color2": "#A71930"},
+  "home": {"name": "Packers", "city": "Green Bay", "abbr": "GB", "rec": "8-7", "color": "#203731", "color2": "#FFB612"},
+  "p1": {"team": "away", "pos": "QUARTERBACK", "first": "C.J.", "last": "STROUD", "stat": "29 TD", "sub": ["3,843 pass yds, 8 INT", "2 TD in win at PHI"]},
+  "p2": {"team": "home", "pos": "QUARTERBACK", "first": "JORDAN", "last": "LOVE", "stat": "31 TD", "sub": ["4,147 pass yds, 12 INT", "15 starts this season"]},
+  "nugget": {"hit": 6, "total": 7, "player": "JOSH JACOBS", "head": "JACOBS: 8+ CARRIES", "text": "8+ rushing attempts in 6 of 7 games (avg 15.86)."},
+  "notes": [
+    {"e": "📺", "t": "HISTORY · GB", "h": "FIRST JAN MNF", "d": "First January MNF for GB"},
+    {"e": "🔁", "t": "STREAK · GB", "h": "4 STRAIGHT", "d": "GB won last 4 vs Houston"},
+    {"e": "🏈", "t": "MNF · GB", "h": "34 SEASONS", "d": "34th straight year on MNF"},
+    {"e": "🛡️", "t": "WIN · HOU", "h": "17-13 AT PHI", "d": "Texans won on Christmas Eve"}
+  ]
+}
