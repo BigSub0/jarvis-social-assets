@@ -1,8 +1,8 @@
 {
-  "date": "2027-01-01",
-  "updated": "2027-01-01T04:44:44-05:00",
+  "date": "2027-01-02",
+  "updated": "2027-01-02T04:44:50-05:00",
   "cards": [
-    {"slot": "pm", "post_time_et": "2027-01-01T19:00:00-05:00", "league": "CFP", "game": "Texas at Wake Forest", "away": "TEX", "home": "WAKE", "start_et": "2027-01-01T20:00:00-05:00", "look": "retro", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2027-01-01/cfb-tex-wake.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2027-01-01/cfb-tex-wake.mp4", "nugget": "Carlos Hernandez: 80+ receiving yards in 10 of 12 games this season (avg 112.25)"},
-    {"slot": "am", "post_time_et": "2027-01-01T07:00:00-05:00", "league": "NFL", "game": "Texans at Packers", "away": "HOU", "home": "GB", "start_et": "2027-01-04T20:15:00-05:00", "look": "bold", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2027-01-01/nfl-hou-gb.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2027-01-01/nfl-hou-gb.mp4", "nugget": "Josh Jacobs: 8+ rushing attempts in 6 of 7 games (avg 15.86)"}
+    {"slot": "pm", "post_time_et": "2027-01-02T19:00:00-05:00", "league": "NBA", "game": "Lakers at Bulls", "away": "LAL", "home": "CHI", "start_et": "2027-01-02T20:00:00-05:00", "look": "hud", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2027-01-02/nba-lal-chi.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2027-01-02/nba-lal-chi.mp4", "nugget": "Luka Doncic: 25+ points in 25 of 27 games this season (avg 36.1)"},
+    {"slot": "am", "post_time_et": "2027-01-02T07:00:00-05:00", "league": "NFL", "game": "Chiefs at Chargers", "away": "KC", "home": "LAC", "start_et": "2027-01-02T20:00:00-05:00", "look": "stadium", "image": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2027-01-02/nfl-kc-lac.jpg", "video": "https://raw.githubusercontent.com/BigSub0/jarvis-social-assets/main/cards/2027-01-02/nfl-kc-lac.mp4", "nugget": "Kenneth Walker III: 50+ rushing + receiving yards in 12 of 12 games (avg 118.17)"}
   ]
 }
