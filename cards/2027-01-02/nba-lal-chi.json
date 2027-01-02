@@ -1,0 +1,16 @@
+{
+  "date": "2027-01-02", "sport": "basketball", "seed": 202,
+  "live": "SATURDAY NIGHT NBA", "hook": ["LUKA", "36 A NIGHT"],
+  "time": "8:00 PM ET", "network": "SPECTRUM SN / CHSN", "venue": "UNITED CENTER", "venuePhoto": "", "photoCredit": "",
+  "away": {"name": "Lakers", "city": "Los Angeles", "abbr": "LAL", "rec": "26-8", "color": "#552583", "color2": "#FDB927"},
+  "home": {"name": "Bulls", "city": "Chicago", "abbr": "CHI", "rec": "13-20", "color": "#CE1141", "color2": "#FFFFFF"},
+  "p1": {"team": "away", "pos": "GUARD", "first": "LUKA", "last": "DONCIC", "stat": "36.1 PPG", "sub": ["8.0 APG, 6.4 RPG", "36 pts at New Orleans"]},
+  "p2": {"team": "home", "pos": "GUARD", "first": "JOSH", "last": "GIDDEY", "stat": "8.9 APG", "sub": ["10.5 PPG, 6.7 RPG", "Day-to-day (back)"]},
+  "nugget": {"hit": 25, "total": 27, "player": "LUKA DONCIC", "head": "DONCIC: 25+ POINTS", "text": "25+ points in 25 of 27 games this season (avg 36.1)."},
+  "notes": [
+    {"e": "🔥", "t": "STREAK · LAL", "h": "3 STRAIGHT W", "d": "Lakers have won 3 in a row"},
+    {"e": "🎯", "t": "HIGH · LAL", "h": "53 VS POR", "d": "Doncic season high, Nov 6"},
+    {"e": "🚑", "t": "INJURY · LAL", "h": "KESSLER DTD", "d": "Illness; 11.4 RPG"},
+    {"e": "🚑", "t": "INJURY · CHI", "h": "J. SMITH OUT", "d": "Left calf; Giddey DTD"}
+  ]
+}

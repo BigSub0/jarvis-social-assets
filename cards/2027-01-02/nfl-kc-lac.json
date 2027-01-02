@@ -1,0 +1,16 @@
+{
+  "date": "2027-01-02", "sport": "football", "seed": 102,
+  "live": "SATURDAY NIGHT FOOTBALL · WEEK 18", "hook": ["CHIEFS", "CLINCH SHOT"],
+  "time": "8:00 PM ET", "network": "PEACOCK", "venue": "SOFI STADIUM", "venuePhoto": "", "photoCredit": "",
+  "away": {"name": "Chiefs", "city": "Kansas City", "abbr": "KC", "rec": "10-5", "color": "#E31837", "color2": "#FFB81C"},
+  "home": {"name": "Chargers", "city": "Los Angeles", "abbr": "LAC", "rec": "3-12", "color": "#0080C6", "color2": "#FFC20E"},
+  "p1": {"team": "away", "pos": "QUARTERBACK", "first": "PATRICK", "last": "MAHOMES", "stat": "26 TD", "sub": ["3,746 pass yds, 9 INT", "Full practice (knee)"]},
+  "p2": {"team": "home", "pos": "QUARTERBACK", "first": "JUSTIN", "last": "HERBERT", "stat": "14 TD", "sub": ["2,816 pass yds, 14 INT", "Final home game of year"]},
+  "nugget": {"hit": 12, "total": 12, "player": "KENNETH WALKER III", "head": "WALKER: 50+ YDS", "text": "50+ rushing + receiving yards in 12 of 12 games (avg 118.17)."},
+  "notes": [
+    {"e": "🏆", "t": "STAKES · KC", "h": "WIN = IN", "d": "A win clinches a playoff spot"},
+    {"e": "🏃", "t": "RB · KC", "h": "1,169 RUSH YDS", "d": "Walker III, 10 rushing TD"},
+    {"e": "🎯", "t": "TE · KC", "h": "KELCE 893 YDS", "d": "66 catches, 5 TD"},
+    {"e": "⚡", "t": "TREND · LAC", "h": "2 OF 3", "d": "Won 2 of 3 since coach change"}
+  ]
+}
